@@ -1,0 +1,104 @@
+/* =========================================================
+   Team — heading + draggable carousel of people
+   (modelled on Superside's "AI raises the floor" section)
+   ========================================================= */
+.team {
+  padding: clamp(64px, 7vw, 100px) 0 clamp(56px, 6vw, 80px);
+  background: #1c0611;
+  color: #fff;
+  overflow: hidden;
+}
+
+.team-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+}
+.team-title {
+  margin: 0;
+  font-family: var(--font);
+  font-size: clamp(2rem, 3.6vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+.team-head p {
+  max-width: 300px;
+  margin: 0 0 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* ---------- Carousel ---------- */
+.team-scroller {
+  margin-top: clamp(36px, 4vw, 48px);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  cursor: grab;
+  outline: none;
+  padding-inline: max(clamp(20px, 5vw, 64px), calc((100vw - 1240px) / 2 + 64px));
+  scroll-padding-inline: max(clamp(20px, 5vw, 64px), calc((100vw - 1240px) / 2 + 64px));
+}
+.team-scroller::-webkit-scrollbar { display: none; }
+.team-scroller.is-dragging { cursor: grabbing; scroll-snap-type: none; }
+.team-scroller.is-dragging * { pointer-events: none; user-select: none; }
+
+.team-track {
+  display: flex;
+  gap: clamp(16px, 2vw, 32px);
+  width: max-content;
+}
+
+.team-card {
+  flex: none;
+  width: clamp(240px, 22vw, 320px);
+  scroll-snap-align: start;
+}
+.team-photo {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background: #d9d9d9;
+  border-radius: 12px;
+}
+.team-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s var(--ease);
+}
+.team-card:hover .team-photo img { transform: scale(1.04); }
+
+.team-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 14px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.75);
+}
+.team-info h3 { margin: 0; font-size: 13px; font-weight: 600; color: #fff; }
+.team-prev { color: rgba(255, 255, 255, 0.45); }
+
+/* Cards fade up one after another when the section enters */
+.js .team-card { opacity: 0; transform: translateY(40px); }
+.team.is-visible .team-card {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+  transition-delay: calc(var(--i, 0) * 90ms);
+}
+
+@media (max-width: 760px) {
+  .team-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .team-head p { font-size: 14px; }
+  .team-card { width: 72vw; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .team-card { opacity: 1; transform: none; }
+}

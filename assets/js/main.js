@@ -10,6 +10,7 @@ import { initCounters } from "./modules/counters.js";
 import { initSlider } from "./modules/slider.js";
 import { initBrands } from "./modules/brands.js";
 import { initVideoModal } from "./modules/video-modal.js";
+import { initDragScroll } from "./modules/drag-scroll.js";
 
 // Tell the page the scripts loaded (see the safety timer in <head>)
 document.documentElement.setAttribute("data-ready", "");
@@ -22,3 +23,4 @@ initCounters();
 initSlider("#servicesSlider");
 initBrands();
 initVideoModal();
+initDragScroll("#teamScroller");

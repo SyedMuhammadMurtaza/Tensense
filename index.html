@@ -20,6 +20,8 @@
   <link rel="stylesheet" href="assets/css/sections/about.css" />
   <link rel="stylesheet" href="assets/css/sections/services.css" />
   <link rel="stylesheet" href="assets/css/sections/process.css" />
+  <link rel="stylesheet" href="assets/css/sections/team.css" />
+  <link rel="stylesheet" href="assets/css/sections/workflow.css" />
   <link rel="stylesheet" href="assets/css/sections/brands.css" />
   <link rel="stylesheet" href="assets/css/animations.css" />
 
@@ -347,7 +349,7 @@
       </div>
     </section>
 
-    <!-- ===================== BRANDS (client logos) ===================== -->
+        <!-- ===================== BRANDS (client logos) ===================== -->
     <!-- PLACEHOLDER: set the real client count in data-count and drop client logos into the slots -->
     <section class="brands" aria-labelledby="brandsTitle">
       <div class="container-wide">
@@ -389,7 +391,7 @@
       </div>
     </section>
 
-      <!-- ===================== PROCESS (video + intro) ===================== -->
+    <!-- ===================== PROCESS (video + intro) ===================== -->
     <section class="process" aria-labelledby="processTitle">
       <div class="container-wide process-inner">
         <div class="process-media">
@@ -429,6 +431,110 @@
         <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4 4 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>
+
+    <!-- ===================== TEAM (draggable people carousel) ===================== -->
+    <!-- PLACEHOLDER: replace names, roles and photos with your real team -->
+    <section class="team" aria-labelledby="teamTitle">
+      <div class="container-wide team-head">
+        <h2 class="team-title reveal" id="teamTitle">AI raises the floor.<br />Creatives raise the ceiling.</h2>
+        <p class="reveal">AI-native experts in strategy, design, development and content, working as one team for your brand.</p>
+      </div>
+
+      <div class="team-scroller" id="teamScroller" tabindex="0" aria-label="Our team (drag or scroll sideways)">
+        <ul class="team-track">
+            <li class="team-card">
+              <div class="team-photo"><!-- <img src="assets/images/team/member-01.webp" alt="Full name"> --></div>
+              <div class="team-info">
+                <h3>Team Member Name</h3>
+                <span>Role</span>
+                <span class="team-prev">Previously at Company</span>
+              </div>
+            </li>
+            <li class="team-card">
+              <div class="team-photo"><!-- <img src="assets/images/team/member-02.webp" alt="Full name"> --></div>
+              <div class="team-info">
+                <h3>Team Member Name</h3>
+                <span>Role</span>
+                <span class="team-prev">Previously at Company</span>
+              </div>
+            </li>
+            <li class="team-card">
+              <div class="team-photo"><!-- <img src="assets/images/team/member-03.webp" alt="Full name"> --></div>
+              <div class="team-info">
+                <h3>Team Member Name</h3>
+                <span>Role</span>
+                <span class="team-prev">Previously at Company</span>
+              </div>
+            </li>
+            <li class="team-card">
+              <div class="team-photo"><!-- <img src="assets/images/team/member-04.webp" alt="Full name"> --></div>
+              <div class="team-info">
+                <h3>Team Member Name</h3>
+                <span>Role</span>
+                <span class="team-prev">Previously at Company</span>
+              </div>
+            </li>
+            <li class="team-card">
+              <div class="team-photo"><!-- <img src="assets/images/team/member-05.webp" alt="Full name"> --></div>
+              <div class="team-info">
+                <h3>Team Member Name</h3>
+                <span>Role</span>
+                <span class="team-prev">Previously at Company</span>
+              </div>
+            </li>
+            <li class="team-card">
+              <div class="team-photo"><!-- <img src="assets/images/team/member-06.webp" alt="Full name"> --></div>
+              <div class="team-info">
+                <h3>Team Member Name</h3>
+                <span>Role</span>
+                <span class="team-prev">Previously at Company</span>
+              </div>
+            </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== WORKFLOW (expanding cards) ===================== -->
+    <section class="workflow" aria-labelledby="workflowTitle">
+      <div class="container-wide workflow-head">
+        <div>
+          <span class="eyebrow">How brands work with us</span>
+          <h2 class="workflow-title reveal" id="workflowTitle">Start with one workflow.<br />Or rebuild the whole system.</h2>
+        </div>
+        <p class="reveal">Some brands start with a single project. Some bring us into the tools they already use. Others have us build and run their whole growth system. Most grow from one to the next.</p>
+      </div>
+
+      <ul class="flow-cards">
+          <li class="flow-card" tabindex="0">
+            <div class="flow-media"><!-- <img src="assets/images/work/flow-01.webp" alt=""> --></div>
+            <h3 class="flow-label" aria-hidden="true">Pilot a project</h3>
+            <div class="flow-body">
+              <span class="flow-step">01 Start</span>
+              <h3>Pilot a project</h3>
+              <p>Start with one focused project: a campaign, a landing page or a month of social content. Or plug us into the tools your team already uses. For example: paid social for one launch, a website refresh or a 6-week content pilot.</p>
+            </div>
+          </li>
+          <li class="flow-card" tabindex="0">
+            <div class="flow-media"><!-- <img src="assets/images/work/flow-02.webp" alt=""> --></div>
+            <h3 class="flow-label" aria-hidden="true">Build your growth system</h3>
+            <div class="flow-body">
+              <span class="flow-step">02 Build</span>
+              <h3>Build your growth system</h3>
+              <p>Our team works alongside yours to build the system behind steady growth. For example: a library of ad creatives, a brand template kit for every channel or AI workflows that automate repetitive tasks.</p>
+            </div>
+          </li>
+          <li class="flow-card" tabindex="0">
+            <div class="flow-media"><!-- <img src="assets/images/work/flow-03.webp" alt=""> --></div>
+            <h3 class="flow-label" aria-hidden="true">Run it as an engine</h3>
+            <div class="flow-body">
+              <span class="flow-step">03 Run</span>
+              <h3>Run it as an engine</h3>
+              <p>An ongoing engine with a dedicated team, AI tools and on-demand specialists, set up around one goal. For example: always-on performance creative, monthly SEO and content, or a fully managed social presence.</p>
+            </div>
+          </li>
+      </ul>
+    </section>
+
 
   </main>
 

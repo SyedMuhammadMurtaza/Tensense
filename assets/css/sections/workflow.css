@@ -1,0 +1,141 @@
+/* =========================================================
+   Workflow — heading + three expanding cards
+   Desktop: hovering a card widens it, its image shrinks to the top
+   and the text panel slides up (as on superside.com).
+   Touch / small screens: text always visible.
+   ========================================================= */
+.workflow {
+  padding-top: clamp(64px, 7vw, 100px);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.workflow-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+}
+.eyebrow {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.workflow-title {
+  margin: 0;
+  font-family: var(--font);
+  font-size: clamp(2rem, 3.6vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+.workflow-head p {
+  max-width: 360px;
+  margin: 0 0 6px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+/* ---------- Cards ---------- */
+.flow-cards {
+  display: flex;
+  height: clamp(460px, 42vw, 620px);
+  margin-top: clamp(36px, 4vw, 48px) !important;
+}
+
+.flow-card {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--bg);
+  outline: none;
+  transition: flex-grow 0.6s var(--ease);
+}
+
+.flow-media {
+  position: absolute;
+  inset: 0;
+  background: #d9d9d9;
+  transition: bottom 0.6s var(--ease);
+}
+.flow-card:nth-child(2) .flow-media { background: #cfcfcf; }
+.flow-card:nth-child(3) .flow-media { background: #c4c4c4; }
+.flow-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Vertical label bottom-right */
+.flow-label {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  margin: 0;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #fff;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.25);
+  transition: opacity 0.35s var(--ease);
+}
+
+/* Text panel that slides up on hover */
+.flow-body {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 38%;
+  padding: 24px 32px;
+  background: var(--bg);
+  transform: translateY(100%);
+  transition: transform 0.6s var(--ease);
+}
+.flow-step { font-size: 12px; color: var(--ink-soft); }
+.flow-body h3 {
+  margin: 6px 0 14px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 400;
+}
+.flow-body p {
+  max-width: 440px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  opacity: 0;
+  transition: opacity 0.4s var(--ease);
+}
+
+/* Active state: hover on desktop, focus for keyboard users */
+@media (hover: hover) and (min-width: 901px) {
+  .flow-card:hover,
+  .flow-card:focus-visible { flex-grow: 1.25; }
+  .flow-card:hover .flow-media,
+  .flow-card:focus-visible .flow-media { bottom: 38%; }
+  .flow-card:hover .flow-body,
+  .flow-card:focus-visible .flow-body { transform: none; }
+  .flow-card:hover .flow-body p,
+  .flow-card:focus-visible .flow-body p { opacity: 1; transition-delay: 0.2s; }
+  .flow-card:hover .flow-label,
+  .flow-card:focus-visible .flow-label { opacity: 0; }
+}
+
+/* Touch devices and narrow screens: stack the cards, text always visible */
+@media (hover: none), (max-width: 900px) {
+  .flow-cards { flex-direction: column; height: auto; }
+  .flow-card { flex: none; }
+  .flow-media { position: relative; aspect-ratio: 16 / 10; }
+  .flow-label { display: none; }
+  .flow-body { position: static; height: auto; transform: none; padding: 22px 20px 36px; }
+  .flow-body p { opacity: 1; }
+}
+@media (max-width: 760px) {
+  .workflow-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .workflow-head p { font-size: 14px; }
+}
