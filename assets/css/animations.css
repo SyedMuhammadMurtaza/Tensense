@@ -13,7 +13,22 @@
   transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
 }
 
+/* Stat boxes: drop in from above, bounce slightly at the bottom, one after another */
+.js .stat { opacity: 0; transform: translateY(-70px); }
+.js .stat.is-visible {
+  animation: drop-bounce 1s cubic-bezier(0.3, 0, 0.3, 1) both;
+  animation-delay: calc(var(--i, 0) * 150ms);
+}
+@keyframes drop-bounce {
+  0%   { opacity: 0; transform: translateY(-70px); }
+  55%  { opacity: 1; transform: translateY(10px); }
+  75%  { transform: translateY(-5px); }
+  90%  { transform: translateY(2px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .js .stat { opacity: 1; transform: none; animation: none; }
   .js .reveal, .js .tile { opacity: 1; transform: none; }
   * { transition: none !important; }
 }

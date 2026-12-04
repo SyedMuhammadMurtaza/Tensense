@@ -1,0 +1,157 @@
+/* =========================================================
+   About — big number with stickers, rating, testimonial, stats
+   ========================================================= */
+.about {
+  padding: clamp(64px, 8vw, 110px) 0 clamp(56px, 7vw, 90px);
+  background: #0a0306;
+  color: #fff;
+}
+
+.about-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+
+/* ---------- Big number ---------- */
+.about-left { display: flex; flex-direction: column; align-items: flex-start; }
+.about-big {
+  position: relative;
+  display: inline-block;
+  margin-top: 40px;
+}
+.about-number {
+  display: inline-flex;
+  align-items: flex-start;
+  font-family: var(--font);
+  font-size: clamp(6rem, 14vw, 13rem);
+  font-weight: 900;
+  line-height: 0.78;
+  letter-spacing: -0.06em;
+}
+.about-number .plus { font-weight: 800; margin-left: 0.02em; }
+
+/* Tilted "Read More" stickers on top of the number */
+.sticker {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 3px;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  transition: transform 0.35s var(--ease);
+}
+.sticker--a {
+  top: 30%;
+  left: 4%;
+  background: var(--brand);
+  color: #fff;
+  transform: rotate(-4deg);
+}
+.sticker--b {
+  top: 52%;
+  left: 40%;
+  height: 36px;
+  padding: 0 14px;
+  font-size: 13px;
+  background: var(--accent);
+  color: #1a0710;
+  transform: rotate(3deg);
+}
+.sticker--a:hover { transform: rotate(0deg) scale(1.06); }
+.sticker--b:hover { transform: rotate(0deg) scale(1.06); }
+
+/* ---------- Right column ---------- */
+.about-title {
+  margin: 0;
+  font-family: var(--font);
+  font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+}
+.rating-score {
+  display: flex;
+  flex-direction: column;
+  padding-right: 14px;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+.rating-score strong { font-size: 22px; line-height: 1; }
+.rating-score span { font-size: 10px; margin-top: 4px; }
+.rating-meta { display: flex; flex-direction: column; gap: 6px; font-size: 10px; font-weight: 600; }
+.stars { display: flex; gap: 3px; }
+.stars i {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border-radius: 2px;
+}
+.stars i::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  background: #0a0306;
+  clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.testimonial { margin: 12px 0 0; }
+.testimonial p {
+  margin: 0;
+  max-width: 340px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.65);
+}
+.testimonial footer { display: flex; flex-direction: column; gap: 4px; margin-top: 24px; }
+.testimonial strong { font-size: 15px; }
+.testimonial footer span { font-size: 11px; color: rgba(255, 255, 255, 0.55); }
+
+/* ---------- Stats ---------- */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: clamp(56px, 7vw, 80px) !important;
+}
+.stat { display: flex; align-items: flex-start; gap: 12px; }
+.stat svg {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  margin-top: 4px;
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.stat div { display: flex; flex-direction: column; }
+.stat strong {
+  font-family: var(--font);
+  font-size: clamp(2rem, 3.4vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.stat div > span { margin-top: 4px; font-size: 12px; color: rgba(255, 255, 255, 0.6); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 860px) {
+  .about-top { grid-template-columns: 1fr; gap: 40px; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
+}
