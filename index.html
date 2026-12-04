@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="assets/css/layout/header.css" />
   <link rel="stylesheet" href="assets/css/sections/hero.css" />
   <link rel="stylesheet" href="assets/css/sections/solutions.css" />
+  <link rel="stylesheet" href="assets/css/sections/about.css" />
+  <link rel="stylesheet" href="assets/css/sections/services.css" />
   <link rel="stylesheet" href="assets/css/animations.css" />
 
   <script>document.documentElement.classList.add("js");</script>
@@ -197,6 +199,141 @@
           <li><a href="#">Performance Marketing</a></li>
           <li><a href="#">Content Production</a></li>
         </ul>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT (big number, rating, stats) ===================== -->
+    <!-- PLACEHOLDER content: replace the 00 figures, rating and testimonial with real ones before going live -->
+    <section class="about" aria-labelledby="aboutTitle">
+      <div class="container-wide about-top">
+        <div class="about-left">
+          <span class="tag">Who We Are</span>
+          <div class="about-big">
+            <span class="about-number"><span data-count="0">00</span><span class="plus">+</span></span>
+            <a href="/about" class="sticker sticker--a">Read More</a>
+            <a href="/about" class="sticker sticker--b">Read More</a>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <h2 class="about-title reveal" id="aboutTitle">We’re Tensense Digital<br />Growth Agency</h2>
+
+          <div class="rating">
+            <div class="rating-score">
+              <strong>0.0</strong>
+              <span>(00 reviews)</span>
+            </div>
+            <div class="rating-meta">
+              <span>Average Rating</span>
+              <span class="stars" aria-label="Rating out of 5">
+                <i></i><i></i><i></i><i></i><i></i>
+              </span>
+            </div>
+          </div>
+
+          <blockquote class="testimonial">
+            <p>“Your client’s testimonial goes here: one or two sentences about the results Tensense delivered and what it was like to work with the team.”</p>
+            <footer>
+              <strong>Client Name</strong>
+              <span>Role, Company</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+
+      <ul class="container-wide stats">
+        <li class="stat" style="--i:0">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="6" width="17" height="21" rx="2"/><path d="M9 12h9M9 16h6"/><circle cx="23" cy="22" r="5"/><path d="m21 22 1.5 1.5L25 21"/></svg>
+          <div><strong><span data-count="0" data-delay="500">00</span> K</strong><span>Projects Completed</span></div>
+        </li>
+        <li class="stat" style="--i:1">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="M5 16h22M16 5c3 3 4.5 7 4.5 11S19 24 16 27c-3-3-4.5-7-4.5-11S13 8 16 5z"/></svg>
+          <div><strong><span data-count="0" data-delay="650">00</span></strong><span>Countries Served</span></div>
+        </li>
+        <li class="stat" style="--i:2">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 7 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/><path d="M16 2v2M16 28v2M2 16h2M28 16h2M6 6l1.5 1.5M24.5 24.5 26 26M6 26l1.5-1.5M24.5 7.5 26 6"/></svg>
+          <div><strong><span data-count="0" data-delay="800">12</span></strong><span>Years of Experience</span></div>
+        </li>
+        <li class="stat" style="--i:3">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="11" r="4"/><circle cx="7" cy="13" r="3"/><circle cx="25" cy="13" r="3"/><path d="M9 26c0-4 3-7 7-7s7 3 7 7M2 24c0-3 2-5 5-5M30 24c0-3-2-5-5-5"/></svg>
+          <div><strong><span data-count="0" data-delay="950">00</span> %</strong><span>Happy Clients</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===================== SERVICES (card slider) ===================== -->
+    <section class="services" aria-labelledby="servicesTitle">
+      <div class="container-wide services-head">
+        <span class="tag">Our Services</span>
+        <div class="services-intro">
+          <h2 class="services-title reveal" id="servicesTitle">Solutions That<br />Drive Digital Success</h2>
+          <a href="/services" class="btn-pill">
+            <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            See all services
+          </a>
+        </div>
+      </div>
+
+      <div class="container-wide">
+        <div class="slider" id="servicesSlider">
+          <ul class="slider-track" tabindex="0" aria-label="Services">
+            <li class="service-card">
+              <div class="card-top">
+                <h3>Web Development<br />&amp; E-commerce.</h3>
+                <span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M9 13l-2 1.5L9 16M15 13l2 1.5-2 1.5"/></svg></span>
+              </div>
+              <p>Fast, conversion-focused websites and online stores built to rank, load quickly and turn visitors into customers.</p>
+              <a href="#" class="btn-pill btn-pill--line"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Read more</a>
+              <ul class="card-tags"><li>WordPress</li><li>Shopify</li><li>Custom Code</li><li>Landing Pages</li></ul>
+            </li>
+            <li class="service-card">
+              <div class="card-top">
+                <h3>Social Media<br />Marketing.</h3>
+                <span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l6 4V6l-6 4z"/><path d="M17 9a4 4 0 0 1 0 6M19.5 6.5a7.5 7.5 0 0 1 0 11"/></svg></span>
+              </div>
+              <p>Strategy, content and paid campaigns across Instagram, Facebook, LinkedIn and TikTok that grow audiences and sales.</p>
+              <a href="#" class="btn-pill btn-pill--line"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Read more</a>
+              <ul class="card-tags"><li>Strategy</li><li>Content</li><li>Paid Ads</li><li>Community</li></ul>
+            </li>
+            <li class="service-card">
+              <div class="card-top">
+                <h3>Branding &amp;<br />Creative Design.</h3>
+                <span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4A4.6 4.6 0 0 0 21 9.8C21 6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></span>
+              </div>
+              <p>Logos, brand identities and campaign creatives that make your business recognisable and consistent everywhere.</p>
+              <a href="#" class="btn-pill btn-pill--line"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Read more</a>
+              <ul class="card-tags"><li>Logo</li><li>Identity</li><li>UI/UX</li><li>Print</li></ul>
+            </li>
+            <li class="service-card">
+              <div class="card-top">
+                <h3>AI Automation<br />&amp; Content.</h3>
+                <span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+              </div>
+              <p>AI workflows, chatbots and AI-generated video and visuals that save your team hours and scale your content output.</p>
+              <a href="#" class="btn-pill btn-pill--line"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Read more</a>
+              <ul class="card-tags"><li>Chatbots</li><li>Workflows</li><li>AI Video</li><li>Integrations</li></ul>
+            </li>
+            <li class="service-card">
+              <div class="card-top">
+                <h3>SEO, AEO<br />&amp; GEO.</h3>
+                <span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M8 11l2 2 3.5-4"/></svg></span>
+              </div>
+              <p>Get found on Google and in AI answers from ChatGPT, Gemini and Perplexity with technical SEO and content that ranks.</p>
+              <a href="#" class="btn-pill btn-pill--line"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Read more</a>
+              <ul class="card-tags"><li>Technical SEO</li><li>Local SEO</li><li>AI Search</li><li>Content</li></ul>
+            </li>
+            <li class="service-card">
+              <div class="card-top">
+                <h3>Performance<br />Marketing.</h3>
+                <span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 16l4-5 3 3 6-8"/><path d="M15 6h4v4"/></svg></span>
+              </div>
+              <p>Google, Meta and LinkedIn ad campaigns managed for return on spend, with clear reporting every month.</p>
+              <a href="#" class="btn-pill btn-pill--line"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10M7 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Read more</a>
+              <ul class="card-tags"><li>Google Ads</li><li>Meta Ads</li><li>Analytics</li><li>CRO</li></ul>
+            </li>
+          </ul>
+          <div class="slider-dots" role="tablist" aria-label="Choose slide"></div>
+        </div>
       </div>
     </section>
   </main>
