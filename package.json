@@ -1,0 +1,14 @@
+{
+  "name": "tensense-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tensense Global website: static HTML/CSS/JS front end with Vercel serverless functions in /api",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {}
+}

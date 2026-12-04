@@ -1,0 +1,19 @@
+/* =========================================================
+   Reveal animations (driven by assets/js/modules/reveal.js)
+   ========================================================= */
+.js .reveal,
+.js .tile {
+  opacity: 0;
+  transform: translateY(24px);
+}
+.js .reveal.is-visible,
+.js .tile.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal, .js .tile { opacity: 1; transform: none; }
+  * { transition: none !important; }
+}

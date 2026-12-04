@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tensense Global | AI-First Digital Agency</title>
+  <meta name="description" content="Tensense Global is an AI-first digital agency for marketing, development and design." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="assets/images/logo/favicon.svg" type="image/svg+xml" />
+
+  <!-- Styles: base → layout → sections → animations -->
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout/header.css" />
+  <link rel="stylesheet" href="assets/css/sections/hero.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="TenSense home">
+        <!-- Swap for the real logo when ready: <img src="assets/images/logo/TS-logoweb.webp" alt="TenSense" width="125" height="27"> -->
+        <span class="logo-ten">Ten</span>Sense.
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="/" class="nav-link is-active">Home</a></li>
+
+          <li class="nav-item has-mega">
+            <button class="nav-link mega-toggle" aria-expanded="false" aria-controls="megaServices">
+              Services
+              <svg class="chevron" width="8" height="8" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3h8L5 8z" fill="currentColor"/></svg>
+            </button>
+
+            <div class="mega" id="megaServices">
+              <a href="#" class="mega-card">
+                <span class="mega-card-title">New Technology, Unmatched Solutions</span>
+                <svg class="mega-card-shape" viewBox="0 0 200 200" aria-hidden="true"><path d="M150 10c20 0 30 18 22 36l-18 40 40 6c22 3 24 34 2 40l-58 16-10 50c-5 22-36 22-40 0l-8-46-52-8c-24-4-24-36 0-40l50-8 20-58c8-20 30-28 52-28z"/></svg>
+                <span class="mega-card-link">View All
+                  <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+
+              <div class="mega-groups">
+                <div class="mega-group">
+                  <p class="mega-heading">Development</p>
+                  <ul>
+                    <li><a href="#">Automotive</a></li>
+                    <li><a href="#">Consumer Products</a></li>
+                    <li><a href="#">Retail, Wholesale &amp; Distribution</a></li>
+                  </ul>
+                </div>
+                <div class="mega-group">
+                  <p class="mega-heading">E-commerce</p>
+                  <ul>
+                    <li><a href="#">Industrial Products &amp; Construction</a></li>
+                    <li><a href="#">Power, Utilities &amp; Renewables</a></li>
+                    <li><a href="#">Energy &amp; Chemicals</a></li>
+                  </ul>
+                </div>
+                <div class="mega-group">
+                  <p class="mega-heading">Marketing &amp; Branding</p>
+                  <ul>
+                    <li><a href="#">Banking &amp; Capital Markets</a></li>
+                    <li><a href="#">Insurance</a></li>
+                    <li><a href="#">Investment Management</a></li>
+                  </ul>
+                </div>
+                <div class="mega-group">
+                  <p class="mega-heading">AI / Automation</p>
+                  <ul>
+                    <li><a href="#">Defense, Security &amp; Justice</a></li>
+                    <li><a href="#">Federal health</a></li>
+                    <li><a href="#">State &amp; Local</a></li>
+                  </ul>
+                </div>
+                <div class="mega-group">
+                  <p class="mega-heading">Creative Designing</p>
+                  <ul>
+                    <li><a href="#">Health Care</a></li>
+                    <li><a href="#">Life Sciences</a></li>
+                  </ul>
+                </div>
+                <div class="mega-group">
+                  <p class="mega-heading">SEO/AEO/GEO</p>
+                  <ul>
+                    <li><a href="#">Technology</a></li>
+                    <li><a href="#">Telecommunications</a></li>
+                    <li><a href="#">Media &amp; Entertainment</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item"><a href="/about" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="/portfolio" class="nav-link">Portfolio</a></li>
+        </ul>
+
+        <a href="/contact" class="btn-contact btn-contact--mobile">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="search-toggle" id="searchToggle" aria-label="Open search">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.25" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <a href="/contact" class="btn-contact btn-contact--desktop">Contact Us</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search overlay -->
+    <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+      <form class="search-form" role="search" action="/" method="get">
+        <input type="search" name="s" id="searchInput" placeholder="Search..." aria-label="Search" />
+        <button type="button" class="search-close" id="searchClose" aria-label="Close search">
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3 3 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container hero-text">
+        <h1 class="hero-title reveal">
+          <span class="line">The global <span class="nowrap">AI-first</span></span>
+          <span class="line">digital growth agency</span>
+        </h1>
+        <p class="hero-sub reveal">
+          We help ambitious founders and marketing leaders at growing brands to scale across USA, UK and Australia whilst improving creative standards, pairing expert AI talent with AI systems.
+        </p>
+      </div>
+
+      <!-- Image mosaic: replace each .tile background with an <img> or <video> later -->
+      <div class="hero-grid" aria-hidden="true">
+        <div class="col col-a">
+          <div class="tile tile-a1"></div>
+          <div class="tile tile-a2"></div>
+        </div>
+        <div class="col col-b">
+          <div class="tile tile-b1"></div>
+        </div>
+        <div class="col col-c">
+          <div class="row row-top">
+            <div class="tile tile-c1"></div>
+            <div class="tile tile-c2"></div>
+          </div>
+          <div class="row row-bottom">
+            <div class="tile tile-c3"></div>
+            <div class="tile tile-c4"></div>
+            <div class="tile tile-c5"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
