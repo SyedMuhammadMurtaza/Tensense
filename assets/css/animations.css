@@ -28,7 +28,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .js .stat { opacity: 1; transform: none; animation: none; }
+  .js .stat,
+  .js .stat.is-visible { opacity: 1; transform: none; animation: none; }
   .js .reveal, .js .tile { opacity: 1; transform: none; }
   * { transition: none !important; }
 }

@@ -19,9 +19,18 @@
   <link rel="stylesheet" href="assets/css/sections/solutions.css" />
   <link rel="stylesheet" href="assets/css/sections/about.css" />
   <link rel="stylesheet" href="assets/css/sections/services.css" />
+  <link rel="stylesheet" href="assets/css/sections/brands.css" />
   <link rel="stylesheet" href="assets/css/animations.css" />
 
-  <script>document.documentElement.classList.add("js");</script>
+  <script>
+    /* Animations hide content until JS reveals it. If the scripts fail to load,
+       show everything after 3s so the page can never stay blank. */
+    (function (d) {
+      d.classList.add("js");
+      setTimeout(function () { if (!d.hasAttribute("data-ready")) d.classList.remove("js"); }, 3000);
+    })(document.documentElement);
+  </script>
+  <script nomodule>document.documentElement.classList.remove("js");</script>
 </head>
 <body>
 
@@ -252,7 +261,7 @@
         </li>
         <li class="stat" style="--i:2">
           <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 7 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/><path d="M16 2v2M16 28v2M2 16h2M28 16h2M6 6l1.5 1.5M24.5 24.5 26 26M6 26l1.5-1.5M24.5 7.5 26 6"/></svg>
-          <div><strong><span data-count="0" data-delay="800">12</span></strong><span>Years of Experience</span></div>
+          <div><strong><span data-count="0" data-delay="800">00</span></strong><span>Years of Experience</span></div>
         </li>
         <li class="stat" style="--i:3">
           <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="11" r="4"/><circle cx="7" cy="13" r="3"/><circle cx="25" cy="13" r="3"/><path d="M9 26c0-4 3-7 7-7s7 3 7 7M2 24c0-3 2-5 5-5M30 24c0-3-2-5-5-5"/></svg>
@@ -333,6 +342,48 @@
             </li>
           </ul>
           <div class="slider-dots" role="tablist" aria-label="Choose slide"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BRANDS (client logos) ===================== -->
+    <!-- PLACEHOLDER: set the real client count in data-count and drop client logos into the slots -->
+    <section class="brands" aria-labelledby="brandsTitle">
+      <div class="container-wide">
+        <h2 class="brands-title reveal" id="brandsTitle">
+          The agency behind <span class="nowrap"><span data-count="0">00</span>+</span> growing global brands
+        </h2>
+
+        <!-- Two logo rows scrolling in opposite directions; the script duplicates them for a seamless loop -->
+        <div class="brands-logos" aria-label="Brands we work with">
+        <div class="logo-marquee" data-direction="left">
+          <ul class="logo-track">
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-01.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-02.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-03.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-04.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-05.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-06.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-07.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-08.svg" alt="Client name"> --></li>
+          </ul>
+        </div>
+        <div class="logo-marquee" data-direction="right">
+          <ul class="logo-track">
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-09.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-10.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-11.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-12.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-13.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-14.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-15.svg" alt="Client name"> --></li>
+            <li class="logo-slot"><!-- <img src="assets/images/clients/client-16.svg" alt="Client name"> --></li>
+          </ul>
+        </div>
+        </div>
+
+        <div class="brands-cta">
+          <a href="/contact" class="btn-dark">Book a call</a>
         </div>
       </div>
     </section>

@@ -8,6 +8,10 @@ import { initReveal } from "./modules/reveal.js";
 import { initSolutions } from "./modules/solutions.js";
 import { initCounters } from "./modules/counters.js";
 import { initSlider } from "./modules/slider.js";
+import { initBrands } from "./modules/brands.js";
+
+// Tell the page the scripts loaded (see the safety timer in <head>)
+document.documentElement.setAttribute("data-ready", "");
 
 initNavigation();
 initSearch();
@@ -15,3 +19,4 @@ initReveal();
 initSolutions();
 initCounters();
 initSlider("#servicesSlider");
+initBrands();

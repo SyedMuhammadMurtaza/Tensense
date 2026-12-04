@@ -1,0 +1,105 @@
+/* =========================================================
+   Brands — headline, client logo grid, CTA
+   (modelled on Superside's "The agency behind 400+ leading global brands")
+   ========================================================= */
+.brands {
+  padding: clamp(80px, 10vw, 150px) 0 clamp(72px, 9vw, 130px);
+  background: var(--bg);
+  color: var(--ink);
+  text-align: center;
+}
+
+.brands-title {
+  margin: 0;
+  font-family: var(--font);
+  font-size: clamp(2.2rem, 5.2vw, 5rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  max-width: 1300px;
+  margin-inline: auto;
+}
+
+/* ---------- Logo marquees: two rows, edges fade out ---------- */
+.brands-logos {
+  display: grid;
+  gap: 28px;
+  max-width: 1240px;
+  margin: clamp(48px, 6vw, 72px) auto 0;
+}
+.logo-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18%, #000 82%, transparent 100%);
+          mask-image: linear-gradient(90deg, transparent 0, #000 18%, #000 82%, transparent 100%);
+}
+.logo-track {
+  display: flex;
+  gap: 64px;
+  width: max-content;
+  animation: logo-scroll var(--logo-duration, 40s) linear infinite;
+}
+.logo-marquee[data-direction="right"] .logo-track { animation-direction: reverse; }
+.logo-marquee:hover .logo-track { animation-play-state: paused; }
+
+@keyframes logo-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(calc(-50% - 32px)); } /* half the track + half the gap */
+}
+
+.logo-slot {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 120px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--tile);
+}
+/* Once a real logo is inside, drop the grey placeholder box */
+.logo-slot:has(img) { background: none; width: auto; }
+.logo-slot img {
+  max-height: 32px;
+  width: auto;
+  height: auto;
+  filter: grayscale(1) brightness(0.25);
+  opacity: 0.85;
+  transition: filter 0.3s var(--ease), opacity 0.3s var(--ease);
+}
+.logo-slot:hover img { filter: none; opacity: 1; }
+
+.brands.is-paused .logo-track { animation-play-state: paused; }
+
+/* ---------- CTA ---------- */
+.brands-cta { margin-top: clamp(48px, 6vw, 72px); }
+.btn-dark {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  background: var(--ink);
+  border-radius: 100px;
+  transition: background 0.25s var(--ease);
+}
+.btn-dark:hover { background: var(--brand); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .brands-logos { gap: 20px; }
+  .logo-track { gap: 36px; }
+  .logo-slot { width: 96px; height: 34px; }
+  @keyframes logo-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(calc(-50% - 18px)); }
+  }
+  .logo-marquee {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+            mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-track { animation: none; }
+}
