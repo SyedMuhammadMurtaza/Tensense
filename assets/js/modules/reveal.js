@@ -5,11 +5,12 @@
 export function initReveal() {
   const revealEls = document.querySelectorAll(".reveal");
   const tiles = document.querySelectorAll(".hero-grid .tile");
+  const stats = document.querySelectorAll(".stat");
 
   revealEls.forEach((el, i) => { el.style.transitionDelay = `${i * 120}ms`; });
   tiles.forEach((el, i) => { el.style.transitionDelay = `${300 + i * 70}ms`; });
 
-  const targets = [...revealEls, ...tiles];
+  const targets = [...revealEls, ...tiles, ...stats];
 
   if (!("IntersectionObserver" in window)) {
     targets.forEach((el) => el.classList.add("is-visible"));
