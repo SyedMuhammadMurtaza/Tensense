@@ -1,0 +1,119 @@
+/* =========================================================
+   Awards — certificate slider (from tensenseglobal.com)
+   Uses the shared slider (.slider-track / .slider-dots in services.css)
+   ========================================================= */
+.awards {
+  padding: clamp(48px, 6vw, 72px) 0 clamp(32px, 4vw, 48px);
+  background: #f6f5f2;
+  color: var(--ink);
+  font-family: var(--font-nav);
+}
+
+.awards-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+/* Small outlined label, light version */
+.pill-label {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 12px;
+  font-size: 9px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--brand);
+  border: 1px solid rgba(128, 15, 69, 0.25);
+  border-radius: 100px;
+}
+.pill-label--dark { color: #fff; border-color: rgba(255, 255, 255, 0.35); }
+
+.awards-title {
+  margin: 16px 0 0;
+  font-family: var(--font-nav);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.awards-title span { color: var(--brand); }
+
+.btn-plum {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  background: var(--brand);
+  border-radius: 100px;
+  white-space: nowrap;
+  transition: background 0.25s var(--ease);
+}
+.btn-plum:hover { background: var(--brand-hover); }
+
+/* ---------- Cards ---------- */
+.awards-slider { margin-top: 24px; }
+.awards-slider .slider-track { --per-view: 4; --gap: 12px; padding: 4px 2px 8px; }
+
+.award-card {
+  flex: 0 0 calc((100% - var(--gap) * (var(--per-view) - 1)) / var(--per-view));
+  min-width: 0;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid #ebe9e4;
+  border-radius: 16px;
+  scroll-snap-align: start;
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+.award-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(28, 20, 24, 0.08); }
+
+.award-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 12px 12px 14px;
+  border: 1px solid #ebe9e4;
+  border-radius: 12px;
+}
+.award-year {
+  align-self: flex-start;
+  padding: 3px 10px;
+  font-size: 9px;
+  border: 1px solid #e3e0da;
+  border-radius: 100px;
+}
+.award-logo {
+  display: grid;
+  place-items: center;
+  height: 84px;
+  margin: 14px 0;
+  border-radius: 8px;
+  background: var(--tile);
+}
+.award-logo:has(img) { background: none; }
+.award-logo img { max-width: 100%; max-height: 84px; object-fit: contain; }
+.award-card h3 {
+  margin: auto 0 0;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+/* Dots: light theme */
+.awards .slider-dots { margin-top: 18px; }
+.awards .slider-dots button { background: #cfcbc4; }
+.awards .slider-dots button[aria-selected="true"] { background: var(--brand); }
+
+@media (max-width: 960px) {
+  .awards-slider .slider-track { --per-view: 2; }
+}
+@media (max-width: 600px) {
+  .awards-head { flex-direction: column; align-items: flex-start; }
+  .awards-slider .slider-track { --per-view: 1.2; }
+}
