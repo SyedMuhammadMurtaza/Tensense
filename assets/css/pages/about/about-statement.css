@@ -1,0 +1,77 @@
+/* =========================================================
+   About page — statement (dark)
+   Badge + scroll-filled headline, then a huge word
+   filled with a photo, cut off at the bottom of the section.
+   ========================================================= */
+.about-statement {
+  position: relative;
+  background: var(--brand-dark);
+  color: #fff;
+  padding-top: clamp(56px, 7vw, 88px);
+  overflow: hidden;
+}
+
+.about-statement-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.statement-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 11px;
+  line-height: 1.5;
+}
+.statement-badge svg { width: 32px; height: 32px; flex: none; color: rgba(255, 255, 255, 0.8); }
+.statement-badge strong { font-weight: 600; }
+
+.statement-title {
+  --tf-from: rgba(255, 255, 255, 0.14);
+  max-width: 400px;
+  margin: 0;
+  text-align: right;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  font-weight: 300;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Big word. Empty data-image → brand gradient; with a photo → photo inside the letters */
+.statement-word {
+  --img: linear-gradient(110deg, #5a1634 0%, #800f45 35%, #3c0d22 55%, #9b2a5c 80%, #4a1029 100%);
+  margin: clamp(40px, 6vw, 72px) 0 -0.18em;
+  font-size: clamp(4rem, 16.5vw, 15.5rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  text-align: center;
+  white-space: nowrap;
+  color: transparent;
+  background-image: var(--img);
+  background-size: cover;
+  background-position: center;
+  -webkit-background-clip: text;
+  background-clip: text;
+  user-select: none;
+  will-change: transform;
+}
+/* Fallback for browsers without text clipping */
+@supports not ((-webkit-background-clip: text) or (background-clip: text)) {
+  .statement-word { color: #5a1634; background: none; }
+}
+
+@media (max-width: 640px) {
+  .about-statement-head { flex-direction: column; }
+  .statement-title { text-align: left; }
+  .statement-word { margin-top: 32px; margin-bottom: -0.1em; transform: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .statement-word { transform: none !important; }
+}

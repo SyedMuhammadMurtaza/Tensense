@@ -1,0 +1,132 @@
+/* =========================================================
+   About page — proven approach
+   Heading + orbit illustration (rotating rings, floating step
+   pills) on the left; intro, accordion and button on the right.
+   ========================================================= */
+.about-approach {
+  background: #fff;
+  color: var(--ink);
+  padding: clamp(64px, 8vw, 104px) 0;
+}
+
+.about-approach-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 7vw, 110px);
+}
+
+.about-approach-left h2 {
+  margin: 0;
+  font-size: clamp(1.7rem, 2.8vw, 2.2rem);
+  font-weight: 300;
+  letter-spacing: -0.03em;
+}
+.about-approach-left h2 strong { font-weight: 600; }
+
+/* ---------- Orbit ---------- */
+.orbit {
+  position: relative;
+  max-width: 440px;
+  aspect-ratio: 4 / 3;
+  margin-top: clamp(28px, 4vw, 48px);
+}
+.orbit-rings {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: #b9b3b6;
+  overflow: visible;
+}
+.orbit-rings ellipse { transform-box: view-box; }
+.js .orbit-rings g { transform-origin: 200px 150px; animation: orbit-spin 40s linear infinite; }
+@keyframes orbit-spin { to { transform: rotate(360deg); } }
+
+.orbit-pill {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-size: 11.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  animation: pill-float 4s ease-in-out infinite;
+  animation-delay: var(--d, 0s);
+}
+.orbit-pill--dark   { background: var(--brand-dark); color: #fff; }
+.orbit-pill--brand  { background: var(--brand); color: #fff; }
+.orbit-pill--soft   { background: #f6dbe6; color: var(--brand-dark); }
+.orbit-pill--accent { background: var(--accent); color: var(--ink); }
+@keyframes pill-float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+
+/* ---------- Right ---------- */
+.approach-lead {
+  max-width: 420px;
+  margin: 0 0 28px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.accordion { margin-bottom: 32px; }
+.acc-item { border-bottom: 1px solid var(--line); }
+.acc-item h3 { margin: 0; }
+.acc-trigger {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 18px 0;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+}
+.acc-trigger:hover { color: var(--brand); }
+.acc-trigger:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+/* Plus that turns into a minus */
+.acc-icon { position: relative; width: 10px; height: 10px; flex: none; }
+.acc-icon::before,
+.acc-icon::after {
+  content: "";
+  position: absolute;
+  left: 0; top: 50%;
+  width: 100%;
+  height: 1.5px;
+  margin-top: -0.75px;
+  background: currentColor;
+  transition: transform 0.35s var(--ease);
+}
+.acc-icon::after { transform: rotate(90deg); }
+.acc-item.is-open .acc-icon::after { transform: rotate(0deg); }
+
+/* Smooth height: animate grid rows 0fr → 1fr */
+.acc-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s var(--ease);
+}
+.acc-panel > div { overflow: hidden; }
+.acc-item.is-open .acc-panel { grid-template-rows: 1fr; }
+.acc-panel p {
+  max-width: 400px;
+  margin: 0;
+  padding-bottom: 18px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 860px) {
+  .about-approach-grid { grid-template-columns: 1fr; }
+  .orbit { margin-inline: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .orbit-rings g, .orbit-pill { animation: none; }
+  .acc-panel, .acc-icon::before, .acc-icon::after { transition: none; }
+}

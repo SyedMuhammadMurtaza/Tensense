@@ -27,6 +27,13 @@
   100% { opacity: 1; transform: translateY(0); }
 }
 
+/* Scroll text fill (assets/js/modules/text-fill.js)
+   Set --tf-from on the heading for the unfilled colour; filled letters
+   take the heading's own colour. */
+[data-text-fill] .tf-word { display: inline-block; white-space: nowrap; }
+[data-text-fill] .tf-char { color: var(--tf-from, rgba(128, 128, 128, 0.45)); transition: color 0.2s linear; }
+[data-text-fill] .tf-char.is-filled { color: inherit; }
+
 @media (prefers-reduced-motion: reduce) {
   .js .stat,
   .js .stat.is-visible { opacity: 1; transform: none; animation: none; }

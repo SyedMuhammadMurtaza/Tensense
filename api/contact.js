@@ -13,7 +13,8 @@ export default async function handler(req, res) {
     return res.status(405).json({ ok: false, error: "Method not allowed" });
   }
 
-  const { name, email, message } = req.body || {};
+  const { name, email, phone = "", company = "", message, website } = req.body || {};
+  if (website) return res.status(200).json({ ok: true }); // honeypot: silently ignore bots
 
   if (!name || !email || !message) {
     return res.status(400).json({ ok: false, error: "Name, email and message are required." });
@@ -31,7 +32,7 @@ export default async function handler(req, res) {
     //   to: process.env.CONTACT_TO_EMAIL,
     //   reply_to: email,
     //   subject: `New enquiry from ${name}`,
-    //   text: message,
+    //   text: `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nCompany: ${company}\n\n${message}`,
     // });
 
     return res.status(200).json({ ok: true });

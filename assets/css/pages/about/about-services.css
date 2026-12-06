@@ -1,0 +1,144 @@
+/* =========================================================
+   About page — services (dark)
+   Small intro + button, big scroll-filled statement,
+   then a drag/scroll row of photo cards with a white panel.
+   ========================================================= */
+.about-services {
+  background: var(--brand-dark);
+  color: #fff;
+  padding: clamp(64px, 8vw, 104px) 0 clamp(64px, 8vw, 104px);
+  overflow: hidden;
+}
+
+.about-services-head {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.6fr);
+  gap: clamp(32px, 6vw, 96px);
+  padding-bottom: clamp(36px, 4vw, 48px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.about-services-kicker { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
+.about-services-intro p {
+  max-width: 260px;
+  margin: 0 0 22px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.65);
+}
+.about-services-title {
+  --tf-from: rgba(255, 255, 255, 0.32);
+  margin: 0;
+  font-size: clamp(1.5rem, 2.7vw, 2.15rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+
+/* Accent pill button for dark backgrounds */
+.btn-accent {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  padding: 0 20px;
+  border-radius: 100px;
+  background: var(--accent);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.25s var(--ease), color 0.25s var(--ease);
+}
+.btn-accent:hover { background: #fff; }
+.btn-accent svg { transition: transform 0.25s var(--ease); }
+.btn-accent:hover svg { transform: translateX(3px); }
+
+/* ---------- Card row ---------- */
+.svc-scroller {
+  margin-top: clamp(36px, 4vw, 48px);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  cursor: grab;
+  outline: none;
+  padding-inline: max(clamp(20px, 5vw, 64px), calc((100vw - 1240px) / 2 + 64px));
+  scroll-padding-inline: max(clamp(20px, 5vw, 64px), calc((100vw - 1240px) / 2 + 64px));
+}
+.svc-scroller::-webkit-scrollbar { display: none; }
+.svc-scroller:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.svc-scroller.is-dragging { cursor: grabbing; scroll-snap-type: none; }
+.svc-scroller.is-dragging * { pointer-events: none; user-select: none; }
+
+.svc-track { display: flex; gap: 20px; width: max-content; }
+
+.svc-card {
+  position: relative;
+  flex: none;
+  width: clamp(270px, 26vw, 326px);
+  aspect-ratio: 326 / 290;
+  border-radius: 8px;
+  overflow: hidden;
+  scroll-snap-align: start;
+}
+.svc-card-media,
+.svc-card > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: var(--tile);
+  transition: transform 0.8s var(--ease);
+}
+.svc-card:hover .svc-card-media,
+.svc-card:hover > img { transform: scale(1.06); }
+
+.svc-card-body {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  padding: 20px 20px 16px;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  transition: transform 0.5s var(--ease);
+}
+.svc-card:hover .svc-card-body { transform: translateY(-6px); }
+.svc-card h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
+.svc-card p {
+  margin: 0 0 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.svc-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.svc-card-link:hover { color: var(--brand); }
+
+/* Staggered entrance (section gets .is-visible from drag-scroll.js) */
+.js .about-services .svc-card { opacity: 0; transform: translateX(60px); }
+.js .about-services.is-visible .svc-card {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.8s var(--ease), transform 0.9s var(--ease);
+  transition-delay: calc(var(--i, 0) * 100ms);
+}
+
+@media (max-width: 760px) {
+  .about-services-head { grid-template-columns: 1fr; }
+  .about-services-title { order: -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .about-services .svc-card { opacity: 1; transform: none; }
+  .svc-card-media, .svc-card > img, .svc-card-body { transition: none; }
+}

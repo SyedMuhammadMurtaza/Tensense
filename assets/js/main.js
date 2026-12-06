@@ -14,6 +14,12 @@ import { initDragScroll } from "./modules/drag-scroll.js";
 import { initTestimonials } from "./modules/testimonials.js";
 import { initForms } from "./modules/forms.js";
 import { initGlitchImages } from "./modules/glitch-image.js";
+import { initTextFill } from "./modules/text-fill.js";
+import { initTabs } from "./modules/tabs.js";
+import { initSplitReveal } from "./modules/split-reveal.js";
+import { initParallax } from "./modules/parallax.js";
+import { initAccordions } from "./modules/accordion.js";
+import { initImageText } from "./modules/image-text.js";
 
 // Tell the page the scripts loaded (see the safety timer in <head>)
 document.documentElement.setAttribute("data-ready", "");
@@ -31,6 +37,13 @@ initTestimonials();
 initSlider("#awardsSlider");
 initForms();
 initGlitchImages();
+initTextFill();
+initTabs();
+initSplitReveal();
+initDragScroll("#aboutServicesScroller");
+initAccordions();
+initImageText();
+initParallax();
 
 // Keep the footer year current
 const year = document.getElementById("year");
