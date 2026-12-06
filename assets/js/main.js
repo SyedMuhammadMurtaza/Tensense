@@ -13,6 +13,7 @@ import { initVideoModal } from "./modules/video-modal.js";
 import { initDragScroll } from "./modules/drag-scroll.js";
 import { initTestimonials } from "./modules/testimonials.js";
 import { initForms } from "./modules/forms.js";
+import { initGlitchImages } from "./modules/glitch-image.js";
 
 // Tell the page the scripts loaded (see the safety timer in <head>)
 document.documentElement.setAttribute("data-ready", "");
@@ -29,6 +30,7 @@ initDragScroll("#teamScroller");
 initTestimonials();
 initSlider("#awardsSlider");
 initForms();
+initGlitchImages();
 
 // Keep the footer year current
 const year = document.getElementById("year");
