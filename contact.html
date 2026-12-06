@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Tensense Global</title>
+  <meta name="description" content="Contact Tensense Global for websites, social media, SEO and AI solutions. Offices in Australia, Canada and Pakistan. Book a free consultation." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@100..900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="assets/images/logo/favicon.svg" type="image/svg+xml" />
+
+  <!-- Styles: base → layout → sections → animations -->
+
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/layout/header.css" />
+  <link rel="stylesheet" href="assets/css/layout/footer.css" />
+  <link rel="stylesheet" href="assets/css/sections/contact-pageinner.css" />
+  <link rel="stylesheet" href="assets/css/pages/contact/contact-page.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+
+  <script>
+    /* Animations hide content until JS reveals it. If the scripts fail to load,
+       show everything after 3s so the page can never stay blank. */
+    (function (d) {
+      d.classList.add("js");
+      setTimeout(function () { if (!d.hasAttribute("data-ready")) d.classList.remove("js"); }, 3000);
+    })(document.documentElement);
+  </script>
+  <script nomodule>document.documentElement.classList.remove("js");</script>
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="TenSense home">
+        <!-- Swap for the real logo when ready: <img src="assets/images/logo/TS-logoweb.webp" alt="TenSense" width="125" height="27"> -->
+        <span class="logo-ten">Ten</span>Sense.
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+
+          <li class="nav-item has-mega">
+            <button class="nav-link mega-toggle" aria-expanded="false" aria-controls="megaServices">
+              Services
+              <svg class="chevron" width="8" height="8" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3h8L5 8z" fill="currentColor"/></svg>
+            </button>
+
+            <div class="mega" id="megaServices">
+              <a href="#" class="mega-card">
+                <span class="mega-card-title">New Technology, Unmatched Solutions</span>
+                <svg class="mega-card-shape" viewBox="0 0 200 200" aria-hidden="true"><path d="M150 10c20 0 30 18 22 36l-18 40 40 6c22 3 24 34 2 40l-58 16-10 50c-5 22-36 22-40 0l-8-46-52-8c-24-4-24-36 0-40l50-8 20-58c8-20 30-28 52-28z"/></svg>
+                <span class="mega-card-link">View All
+                  <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+
+              <div class="mega-groups">
+                <div class="mega-group">
+                  <p class="mega-heading">Development</p>
+                  <ul>
+                    <li><a href="#">Automotive</a></li>
+                    <li><a href="#">Consumer Products</a></li>
+                    <li><a href="#">Retail, Wholesale &amp; Distribution</a></li>
+                  </ul>
+                </div>
+                <div class="mega-group">
+                  <p class="mega-heading">E-commerce</p>
+                  <ul>
+                    <li><a href="#">Industrial Products &amp; Construction</a></li>
+                    <li><a href="#">Power, Utilities &amp; Renewables</a></li>
+                    <li><a href="#">Energy &amp; Chemicals</a></li>
+                  </ul>
+                </div>
+                <div class="mega-group">
+                  <p class="mega-heading">Marketing &amp; Branding</p>
+                  <ul>
+                    <li><a href="#">Banking &amp; Capital Markets</a></li>
+                    <li><a href="#">Insurance</a></li>
+                    <li><a href="#">Investment Management</a></li>
+                  </ul>
+                </div>
+                <div class="mega-group">
+                  <p class="mega-heading">AI / Automation</p>
+                  <ul>
+                    <li><a href="#">Defense, Security &amp; Justice</a></li>
+                    <li><a href="#">Federal health</a></li>
+                    <li><a href="#">State &amp; Local</a></li>
+                  </ul>
+                </div>
+                <div class="mega-group">
+                  <p class="mega-heading">Creative Designing</p>
+                  <ul>
+                    <li><a href="#">Health Care</a></li>
+                    <li><a href="#">Life Sciences</a></li>
+                  </ul>
+                </div>
+                <div class="mega-group">
+                  <p class="mega-heading">SEO/AEO/GEO</p>
+                  <ul>
+                    <li><a href="#">Technology</a></li>
+                    <li><a href="#">Telecommunications</a></li>
+                    <li><a href="#">Media &amp; Entertainment</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="/portfolio" class="nav-link">Portfolio</a></li>
+        </ul>
+
+        <a href="contact.html" class="btn-contact btn-contact--mobile" aria-current="page">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="search-toggle" id="searchToggle" aria-label="Open search">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.25" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <a href="contact.html" class="btn-contact btn-contact--desktop" aria-current="page">Contact Us</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search overlay -->
+    <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+      <form class="search-form" role="search" action="/" method="get">
+        <input type="search" name="s" id="searchInput" placeholder="Search..." aria-label="Search" />
+        <button type="button" class="search-close" id="searchClose" aria-label="Close search">
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3 3 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== CONTACT HERO ===================== -->
+    <section class="contact-hero" aria-labelledby="contactHeroTitle">
+      <div class="container-wide">
+        <div class="contact-hero-head">
+          <span class="pill-label reveal">Contact Us</span>
+          <h1 id="contactHeroTitle" class="reveal">Let's Connect</h1>
+          <p class="reveal">We look forward to hearing about your growth goals.</p>
+        </div>
+
+        <ul class="contact-info">
+          <li class="reveal">
+            <span class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <span><small>Our offices</small><a href="#officesTitle">Australia · Canada · Pakistan</a></span>
+          </li>
+          <li class="reveal">
+            <span class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+            <span><small>Our phone</small><a href="tel:+14156049109">+1 415 604 9109</a> · <a href="tel:+923248248565">+92 324 8248565</a></span>
+          </li>
+          <li class="reveal">
+            <span class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <span><small>Our email</small><a href="mailto:info@tensenseglobal.com">info@tensenseglobal.com</a></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== GET IN TOUCH (form) ===================== -->
+    <section class="get-in-touch" aria-labelledby="gitTitle">
+      <div class="container-wide">
+        <div class="contact-card contact-card--page reveal">
+          <div class="contact-form-wrap">
+            <span class="pill-label pill-label--dark">Contact Us</span>
+            <h2 class="contact-title" id="gitTitle">Get in Touch</h2>
+            <p class="contact-intro">Have a question or feedback? Fill out the form below, and we'll respond promptly!</p>
+
+            <!-- Sends to /api/contact (api/contact.js) -->
+            <form class="contact-form" id="getInTouchForm" novalidate>
+              <div class="field">
+                <label for="gt-name">Your name</label>
+                <input id="gt-name" name="name" type="text" placeholder="e.g. John Smith" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="gt-email">Email address</label>
+                <input id="gt-email" name="email" type="email" placeholder="e.g. john@gmail.com" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="gt-phone">Phone number</label>
+                <input id="gt-phone" name="phone" type="tel" placeholder="e.g. +1 222 444 66" autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="gt-company">Company name</label>
+                <input id="gt-company" name="company" type="text" placeholder="e.g. Execor" autocomplete="organization" />
+              </div>
+              <div class="field field--full">
+                <label for="gt-message">Your message</label>
+                <textarea id="gt-message" name="message" rows="3" placeholder="Type here ..." required></textarea>
+              </div>
+              <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <div class="field--full form-foot">
+                <button type="submit" class="btn-submit">Submit</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+
+          <div class="contact-media">
+            <!-- <img src="assets/images/contact/office.webp" alt="Tensense team in a client meeting"> -->
+            <div class="contact-note">
+              <span class="note-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+              <p>Call us at <a href="tel:+14156049109">+1 415 604 9109</a> or fill out our form, and we'll contact you within one business day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OFFICE LOCATIONS ===================== -->
+    <section class="offices" aria-labelledby="officesTitle">
+      <div class="container-wide">
+        <h2 class="offices-title reveal" id="officesTitle">Office Locations</h2>
+        <div class="offices-grid">
+          <article class="office-card office-card--featured reveal">
+            <span class="pill-label pill-label--dark">Australia</span>
+            <h3>Camberwell</h3>
+            <p class="office-city">Camberwell, Victoria</p>
+            <address>738 Burke Rd, Camberwell VIC 3124, Australia</address>
+            <a class="office-link" href="https://www.google.com/maps/search/?api=1&amp;query=738+Burke+Rd+Camberwell+VIC+3124" target="_blank" rel="noopener">Get directions <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8l6-6M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+          </article>
+          <article class="office-card reveal">
+            <span class="pill-label">Canada</span>
+            <h3>Enderby</h3>
+            <p class="office-city">Enderby, British Columbia</p>
+            <address>702 Russell Ave, Enderby, BC V0E 1V0, Canada</address>
+            <a class="office-link" href="https://www.google.com/maps/search/?api=1&amp;query=702+Russell+Ave+Enderby+BC+V0E+1V0" target="_blank" rel="noopener">Get directions <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8l6-6M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+          </article>
+          <article class="office-card reveal">
+            <span class="pill-label">Pakistan</span>
+            <h3>Karachi</h3>
+            <p class="office-city">Karachi, Sindh</p>
+            <address>B-13 Street 05 Block-10, CD 5700, Karachi, Pakistan</address>
+            <a class="office-link" href="https://www.google.com/maps/search/?api=1&amp;query=B-13+Street+05+Block-10+Karachi" target="_blank" rel="noopener">Get directions <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8l6-6M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FREE CONSULTATION ===================== -->
+    <section class="consult" aria-labelledby="consultTitle">
+      <div class="container-wide consult-grid">
+        <!-- <img src="assets/images/contact/consultation.webp" alt=""> -->
+        <div class="consult-media reveal"></div>
+        <div class="consult-card reveal">
+          <span class="pill-label pill-label--dark">Free Consultation</span>
+          <svg class="consult-star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1v18M1 10h18M3.6 3.6l12.8 12.8M16.4 3.6 3.6 16.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <h2 id="consultTitle">Schedule a Free Consultation at Your Preferred Time</h2>
+          <!-- Put your Google Calendar booking link in the href below -->
+          <a href="#" class="consult-btn" target="_blank" rel="noopener">Free Consultation <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 8l6-6M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT (form card) ===================== -->
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
+      <div class="container-wide">
+        <div class="contact-card">
+          <div class="contact-form-wrap">
+            <span class="pill-label pill-label--dark">Let's Connect</span>
+            <h2 class="contact-title" id="contactTitle">Let's Build Something<br />That Grows.</h2>
+            <p class="contact-intro">Connect with our team for a free consultation and a tailored digital growth strategy — no fluff, just results.</p>
+
+            <!-- Sends to /api/contact (api/contact.js) -->
+            <form class="contact-form" id="contactFormBottom" novalidate>
+              <div class="field">
+                <label for="cb-name">Your name</label>
+                <input id="cb-name" name="name" type="text" placeholder="e.g. John Smith" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="cb-email">Email address</label>
+                <input id="cb-email" name="email" type="email" placeholder="e.g. john@gmail.com" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="cb-phone">Phone number</label>
+                <input id="cb-phone" name="phone" type="tel" placeholder="e.g. +1 222 444 66" autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="cb-company">Company name</label>
+                <input id="cb-company" name="company" type="text" placeholder="e.g. Execor" autocomplete="organization" />
+              </div>
+              <div class="field field--full">
+                <label for="cb-message">Your message</label>
+                <textarea id="cb-message" name="message" rows="3" placeholder="Type here ..." required></textarea>
+              </div>
+              <!-- Honeypot: hidden from people, catches spam bots -->
+              <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <div class="field--full form-foot">
+                <button type="submit" class="btn-submit">Schedule a Free Consultation</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+
+          <div class="contact-media">
+            <!-- <img src="assets/images/work/contact.webp" alt="Tensense team in a client meeting"> -->
+            <div class="contact-note">
+              <span class="note-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>
+              <!-- Put your Google Calendar booking link in the href below -->
+              <p>Schedule an appointment at <a href="#" target="_blank" rel="noopener">Google Calendar</a> or fill out our form, and we'll contact you within one business day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER ===================== -->
+    <section class="newsletter" aria-label="Newsletter">
+      <div class="container-wide newsletter-inner">
+        <p>Join our inner circle. Every month we share real insights on digital trends, creative strategy, and what top brands are doing</p>
+        <!-- Sends to /api/subscribe (api/subscribe.js) -->
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <label class="visually-hidden" for="nl-email">Your email address</label>
+          <input id="nl-email" name="email" type="email" placeholder="Your email address" autocomplete="email" required />
+          <button type="submit" aria-label="Subscribe">
+            <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container-wide footer-top">
+      <div class="footer-brand">
+        <a href="/" class="logo" aria-label="TenSense home"><span class="logo-ten">Ten</span>Sense.</a>
+
+        <address>
+          <p><strong>Camberwell</strong>738 Burke Rd Camberwell VIC 3124<br />Australia</p>
+          <p><strong>Enderby</strong>702 Russell Ave Enderby, BC V0E 1V0<br />Canada</p>
+          <p><strong>Karachi</strong>B-13 Street 05 Block-10, CD 5700<br />Karachi</p>
+          <p class="footer-contacts">
+            <a href="mailto:info@tensenseglobal.com">info@tensenseglobal.com</a>
+            <a href="tel:+14156049109">+1 415 604 9109</a>
+            <a href="tel:+923248248565">+92 3248248565</a>
+          </p>
+        </address>
+
+        <a href="contact.html" class="btn-footer">Contact Us
+          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <nav class="footer-col" aria-label="Industries">
+        <h3>Industries</h3>
+        <ul>
+          <li><a href="#">Automotive</a></li>
+          <li><a href="#">Defense, Security &amp; Justice</a></li>
+          <li><a href="#">Energy &amp; Chemicals</a></li>
+          <li><a href="#">Health Care</a></li>
+          <li><a href="#">Investment Management</a></li>
+          <li><a href="#">Telecommunications</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Services">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Consulting</a></li>
+          <li><a href="#">Audit &amp; Assurance</a></li>
+          <li><a href="#">Risk &amp; Financial Advisory</a></li>
+          <li><a href="#">AI &amp; Analytics</a></li>
+          <li><a href="#">M&amp;A &amp; Restructuring</a></li>
+          <li><a href="#">Tax</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Quick links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Our philosophy</a></li>
+          <li><a href="#">Insights</a></li>
+          <li><a href="#">Success story</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Our team</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container-wide footer-bottom">
+      <p>© <span id="year">2026</span> TenSense. All rights reserved</p>
+      <ul class="footer-legal">
+        <li><a href="/terms">Terms</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+      </ul>
+      <ul class="footer-social">
+        <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/></svg></a></li>
+        <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.2A4.8 4.8 0 1 0 12 16.8 4.8 4.8 0 0 0 12 7.2zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zM17 5.8a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM20.9 8.2c-.1-1.5-.4-2.8-1.5-3.9S17 2.9 15.5 2.8C14 2.7 10 2.7 8.5 2.8 7 2.9 5.7 3.2 4.6 4.3S3.2 6.7 3.1 8.2C3 9.7 3 14.3 3.1 15.8c.1 1.5.4 2.8 1.5 3.9s2.4 1.4 3.9 1.5c1.5.1 5.5.1 7 0 1.5-.1 2.8-.4 3.9-1.5s1.4-2.4 1.5-3.9c.1-1.5.1-6.1 0-7.6zm-2 9.3a3.1 3.1 0 0 1-1.8 1.8c-1.2.5-4.1.4-5.1.4s-3.9.1-5.1-.4a3.1 3.1 0 0 1-1.8-1.8c-.5-1.2-.4-4.1-.4-5.5s-.1-4.3.4-5.5a3.1 3.1 0 0 1 1.8-1.8c1.2-.5 4.1-.4 5.1-.4s3.9-.1 5.1.4a3.1 3.1 0 0 1 1.8 1.8c.5 1.2.4 4.1.4 5.5s.1 4.3-.4 5.5z"/></svg></a></li>
+        <li><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.9 20H3.6V9.3h3.3zM5.2 7.8a1.9 1.9 0 1 1 0-3.8 1.9 1.9 0 0 1 0 3.8zM20.4 20h-3.3v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20H10V9.3h3.2v1.5c.4-.8 1.5-1.7 3.1-1.7 3.3 0 3.9 2.2 3.9 5z"/></svg></a></li>
+        <li><a href="#" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

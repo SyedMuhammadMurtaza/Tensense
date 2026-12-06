@@ -127,6 +127,10 @@
   border-color: #fff;
 }
 
+/* Pause the looping animations while the section is off-screen (set by solutions.js) */
+.solutions.is-paused .solutions-title,
+.solutions.is-paused .marquee-track { animation-play-state: paused; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .solutions-social {

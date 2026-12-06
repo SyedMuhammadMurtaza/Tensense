@@ -137,6 +137,7 @@
 }
 
 /* ---------- Dots ---------- */
+.slider-dots[hidden] { display: none; }
 .slider-dots {
   display: flex;
   justify-content: center;
