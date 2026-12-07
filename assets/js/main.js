@@ -20,6 +20,8 @@ import { initSplitReveal } from "./modules/split-reveal.js";
 import { initParallax } from "./modules/parallax.js";
 import { initAccordions } from "./modules/accordion.js";
 import { initImageText } from "./modules/image-text.js";
+import { initTimelines } from "./modules/timeline.js";
+import { initFeatureCycles } from "./modules/feature-cycle.js";
 
 // Tell the page the scripts loaded (see the safety timer in <head>)
 document.documentElement.setAttribute("data-ready", "");
@@ -43,6 +45,8 @@ initSplitReveal();
 initDragScroll("#aboutServicesScroller");
 initAccordions();
 initImageText();
+initTimelines();
+initFeatureCycles();
 initParallax();
 
 // Keep the footer year current
