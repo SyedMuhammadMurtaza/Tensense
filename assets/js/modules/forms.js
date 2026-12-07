@@ -1,7 +1,7 @@
 /* =========================================================
    Contact + newsletter forms
    Validate in the browser, then POST JSON to the Vercel functions:
-   - #contactForm    → /api/contact
+   - #contactForm    → /apicontact.html
    - #newsletterForm → /api/subscribe
    ========================================================= */
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -72,7 +72,7 @@ function wireForm(form, { url, required, success, validate }) {
 
 export function initForms() {
   wireForm(document.getElementById("contactForm"), {
-    url: "/api/contact",
+    url: "/apicontact.html",
     required: ["name", "email", "message"],
     success: "Thanks! We'll contact you within one business day.",
   });

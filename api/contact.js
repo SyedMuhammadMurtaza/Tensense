@@ -1,5 +1,5 @@
 /* =========================================================
-   POST /api/contact — contact form endpoint (Vercel Serverless Function)
+   POST /apicontact.html — contact form endpoint (Vercel Serverless Function)
 
    Not wired to an email provider yet. When ready:
    1. npm install resend        (or nodemailer / @sendgrid/mail)

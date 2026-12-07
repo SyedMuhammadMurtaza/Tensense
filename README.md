@@ -13,7 +13,7 @@ Static HTML/CSS/JS front end, hosted on Vercel, with serverless functions in `/a
 ├── .env.example           Environment variables the back end needs
 │
 ├── api/                   Vercel Serverless Functions (back end)
-│   └── contact.js         POST /api/contact (email sending not wired yet)
+│   └── contact.js         POST /apicontact.html (email sending not wired yet)
 │
 └── assets/
     ├── css/
@@ -35,11 +35,11 @@ Static HTML/CSS/JS front end, hosted on Vercel, with serverless functions in `/a
 
 ## Adding pages
 
-Create the HTML file at the root, for example `about.html`. With `cleanUrls` it is served at `/about`. Copy the `<head>` and `<header>` from `index.html`, then add a stylesheet for the new page in `assets/css/sections/`.
+Create the HTML file at the root, for example `about.html`. With `cleanUrls` it is served at `about.html`. Copy the `<head>` and `<header>` from `index.html`, then add a stylesheet for the new page in `assets/css/sections/`.
 
 ## Adding back-end features
 
-Every file in `api/` becomes an endpoint: `api/contact.js` is served at `/api/contact`. Install packages with `npm install <name>`. Add secrets in Vercel under Project → Settings → Environment Variables.
+Every file in `api/` becomes an endpoint: `apicontact.html.js` is served at `/apicontact.html`. Install packages with `npm install <name>`. Add secrets in Vercel under Project → Settings → Environment Variables.
 
 ## Vercel settings
 
