@@ -43,16 +43,16 @@
 
       <nav class="main-nav" id="mainNav" aria-label="Main navigation">
         <ul class="nav-list">
-          <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="/" class="nav-link is-active">Home</a></li>
 
-          <li class="nav-item has-mega">
+                    <li class="nav-item has-mega">
             <button class="nav-link mega-toggle" aria-expanded="false" aria-controls="megaServices">
               Services
               <svg class="chevron" width="8" height="8" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3h8L5 8z" fill="currentColor"/></svg>
             </button>
 
             <div class="mega" id="megaServices">
-              <a href="#" class="mega-card">
+              <a href="/services" class="mega-card">
                 <span class="mega-card-title">New Technology, Unmatched Solutions</span>
                 <svg class="mega-card-shape" viewBox="0 0 200 200" aria-hidden="true"><path d="M150 10c20 0 30 18 22 36l-18 40 40 6c22 3 24 34 2 40l-58 16-10 50c-5 22-36 22-40 0l-8-46-52-8c-24-4-24-36 0-40l50-8 20-58c8-20 30-28 52-28z"/></svg>
                 <span class="mega-card-link">View All
@@ -60,53 +60,72 @@
                 </span>
               </a>
 
-              <div class="mega-groups">
-                <div class="mega-group">
-                  <p class="mega-heading">Development</p>
-                  <ul>
-                    <li><a href="#">Automotive</a></li>
-                    <li><a href="#">Consumer Products</a></li>
-                    <li><a href="#">Retail, Wholesale &amp; Distribution</a></li>
-                  </ul>
+                          <div class="mega-groups">
+                <!-- Column 1 -->
+                <div class="mega-col">
+                  <div class="mega-group">
+                    <p class="mega-heading">Development</p>
+                    <ul>
+                      <li><a href="/services/web-development">Web Development</a></li>
+                      <li><a href="/services/app-development">App Development</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-group">
+                    <p class="mega-heading">AI / Automation</p>
+                    <ul>
+                      <li><a href="/services/system-development">System Development</a></li>
+                      <li><a href="/services/automation-and-workflow-creation">Automation &amp; Workflow Creation</a></li>
+                    </ul>
+                  </div>
                 </div>
-                <div class="mega-group">
-                  <p class="mega-heading">E-commerce</p>
-                  <ul>
-                    <li><a href="#">Industrial Products &amp; Construction</a></li>
-                    <li><a href="#">Power, Utilities &amp; Renewables</a></li>
-                    <li><a href="#">Energy &amp; Chemicals</a></li>
-                  </ul>
+
+                <!-- Column 2 -->
+                <div class="mega-col">
+                  <div class="mega-group">
+                    <p class="mega-heading">Creative Designing</p>
+                    <ul>
+                      <li><a href="/services/ad-creative">Ad Creative</a></li>
+                      <li><a href="/services/social-media-creative">Social Media Creative</a></li>
+                      <li><a href="/services/presentation-design">Presentation Design</a></li>
+                      <li><a href="/services/illustration-design">Illustration Design</a></li>
+                      <li><a href="/services/motion-design">Motion Design</a></li>
+                      <li><a href="/services/video-creation">Video Creation</a></li>
+                      <li><a href="/services/product-design">Product Design</a></li>
+                    </ul>
+                  </div>
                 </div>
-                <div class="mega-group">
-                  <p class="mega-heading">Marketing &amp; Branding</p>
-                  <ul>
-                    <li><a href="#">Banking &amp; Capital Markets</a></li>
-                    <li><a href="#">Insurance</a></li>
-                    <li><a href="#">Investment Management</a></li>
-                  </ul>
+
+                <!-- Column 3 -->
+                <div class="mega-col">
+                  <div class="mega-group">
+                    <p class="mega-heading">Marketing &amp; Branding</p>
+                    <ul>
+                      <li><a href="/services/branding-services">Branding Services</a></li>
+                      <li><a href="/services/packaging-and-merchandise-design">Packaging &amp; Merchandise Design</a></li>
+                      <li><a href="/services/social-media-ads">Social Media Ads</a></li>
+                      <li><a href="/services/customized-email-marketing">Customized Email Marketing</a></li>
+                      <li><a href="/services/designed-email-marketing">Designed Email Marketing</a></li>
+                      <li><a href="/services/campaign-strategy">Campaign Strategy</a></li>
+                    </ul>
+                  </div>
                 </div>
-                <div class="mega-group">
-                  <p class="mega-heading">AI / Automation</p>
-                  <ul>
-                    <li><a href="#">Defense, Security &amp; Justice</a></li>
-                    <li><a href="#">Federal health</a></li>
-                    <li><a href="#">State &amp; Local</a></li>
-                  </ul>
-                </div>
-                <div class="mega-group">
-                  <p class="mega-heading">Creative Designing</p>
-                  <ul>
-                    <li><a href="#">Health Care</a></li>
-                    <li><a href="#">Life Sciences</a></li>
-                  </ul>
-                </div>
-                <div class="mega-group">
-                  <p class="mega-heading">SEO/AEO/GEO</p>
-                  <ul>
-                    <li><a href="#">Technology</a></li>
-                    <li><a href="#">Telecommunications</a></li>
-                    <li><a href="#">Media &amp; Entertainment</a></li>
-                  </ul>
+
+                <!-- Column 4 -->
+                <div class="mega-col">
+                  <div class="mega-group">
+                    <p class="mega-heading">E-commerce</p>
+                    <ul>
+                      <li><a href="/services/store-development">Store Development</a></li>
+                      <li><a href="/services/sales-funnel-setup">Sales Funnel Setup</a></li>
+                      <li><a href="/services/payment-gateway-integration">Payment Gateway Integration</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-group">
+                    <p class="mega-heading">SEO / AEO / GEO</p>
+                    <ul>
+                      <li><a href="/services/seo-aeo-and-geo">SEO, AEO &amp; GEO</a></li>
+                    </ul>
+                  </div>
                 </div>
               </div>
             </div>
@@ -116,14 +135,14 @@
           <li class="nav-item"><a href="/portfolio" class="nav-link">Portfolio</a></li>
         </ul>
 
-        <a href="contact.html" class="btn-contact btn-contact--mobile" aria-current="page">Contact Us</a>
+        <a href="contact.html" class="btn-contact btn-contact--mobile">Contact Us</a>
       </nav>
 
       <div class="header-actions">
         <button class="search-toggle" id="searchToggle" aria-label="Open search">
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.25" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
         </button>
-        <a href="contact.html" class="btn-contact btn-contact--desktop" aria-current="page">Contact Us</a>
+        <a href="contact.html" class="btn-contact btn-contact--desktop">Contact Us</a>
         <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
           <span></span><span></span>
         </button>
