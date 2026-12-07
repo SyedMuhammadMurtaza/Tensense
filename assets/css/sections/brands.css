@@ -3,7 +3,7 @@
    (modelled on Superside's "The agency behind 400+ leading global brands")
    ========================================================= */
 .brands {
-  padding: clamp(80px, 10vw, 150px) 0 clamp(72px, 9vw, 130px);
+  padding: clamp(80px, 10vw, 170px) 0 clamp(72px, 9vw, 170px);
   background: var(--bg);
   color: var(--ink);
   text-align: center;

@@ -7,11 +7,11 @@
   --sol-bg-bottom: #3a0b24;
   --sol-ink: #ffffff;
   --sol-pill-line: rgba(255, 255, 255, 0.16);
-
   position: relative;
   overflow: hidden;
-  padding: clamp(72px, 9vw, 130px) 0 clamp(56px, 7vw, 96px);
-  background: linear-gradient(180deg, var(--sol-bg-top) 0%, var(--sol-bg-bottom) 100%);
+  padding: 65px;
+  /* background: linear-gradient(180deg, var(--sol-bg-top) 0%, var(--sol-bg-bottom) 100%); */
+   background: #640b36;
   color: var(--sol-ink);
 }
 
@@ -106,7 +106,7 @@
   to   { transform: translateX(-50%); }
 }
 
-.marquee-track a {
+.marquee-track-items {
   display: inline-flex;
   align-items: center;
   height: 48px;
@@ -121,7 +121,7 @@
   border-radius: 100px;
   transition: background 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
 }
-.marquee-track a:hover {
+.marquee-track-items:hover {
   background: #fff;
   color: var(--brand);
   border-color: #fff;

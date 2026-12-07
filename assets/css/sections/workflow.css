@@ -33,9 +33,9 @@
   letter-spacing: -0.03em;
 }
 .workflow-head p {
-  max-width: 360px;
+  max-width: 410px;
   margin: 0 0 6px;
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.55;
   color: var(--ink-soft);
 }

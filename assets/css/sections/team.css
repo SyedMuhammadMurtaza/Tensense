@@ -2,9 +2,18 @@
    Team — heading + draggable carousel of people
    (modelled on Superside's "AI raises the floor" section)
    ========================================================= */
+
+.container-team{
+   width: 100%;
+  max-width: 1750px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5vw, 64px);
+}
+
+
 .team {
   padding: clamp(64px, 7vw, 100px) 0 clamp(56px, 6vw, 80px);
-  background: #1c0611;
+  background: #51082b;
   color: #fff;
   overflow: hidden;
 }
@@ -24,9 +33,9 @@
   letter-spacing: -0.03em;
 }
 .team-head p {
-  max-width: 300px;
+  max-width: 365px;
   margin: 0 0 8px;
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.7);
 }
@@ -39,7 +48,7 @@
   scrollbar-width: none;
   cursor: grab;
   outline: none;
-  padding-inline: max(clamp(20px, 5vw, 64px), calc((100vw - 1240px) / 2 + 64px));
+  padding-inline: max(clamp(20px, 5vw, 64px), calc((73vw - 1240px) / 2 + 64px));
   scroll-padding-inline: max(clamp(20px, 5vw, 64px), calc((100vw - 1240px) / 2 + 64px));
 }
 .team-scroller::-webkit-scrollbar { display: none; }

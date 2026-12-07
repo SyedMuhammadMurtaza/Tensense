@@ -2,8 +2,8 @@
    About — big number with stickers, rating, testimonial, stats
    ========================================================= */
 .about {
-  padding: clamp(64px, 8vw, 110px) 0 clamp(56px, 7vw, 90px);
-  background: #0a0306;
+  padding:170px 0px 170px 0px;
+  background: #030303;
   color: #fff;
 }
 

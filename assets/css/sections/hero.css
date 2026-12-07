@@ -1,13 +1,21 @@
 /* =========================================================
    Hero
    ========================================================= */
-.hero { padding: 56px 0 96px; }
 
-.hero-text { text-align: center; }
+.container-hero-text{
+      width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    text-align: center;
+}
+
+
+.hero { padding: 140px 0 96px; }
 
 .hero-title {
   margin: 0;
-  font-size: clamp(2.5rem, 5.4vw, 5.25rem);
+  font-size: clamp(3.5rem, 5.7vw, 5.4rem);
   font-weight: 400;
   line-height: 0.95;
   letter-spacing: -0.035em;
@@ -18,9 +26,9 @@
 .nowrap { white-space: nowrap; }
 
 .hero-sub {
-  max-width: 470px;
+  max-width: 620px;
   margin: 28px auto 0;
-  font-size: 15px;
+  font-size: 18px;
   line-height: 1.5;
   color: var(--ink-soft);
 }
@@ -31,7 +39,7 @@
   display: flex;
   gap: var(--gap);
   width: calc(100% - 64px);
-  max-width: 1440px;
+  max-width: 1700px;
   margin: 72px auto 0;
   aspect-ratio: 1090 / 415;
 }

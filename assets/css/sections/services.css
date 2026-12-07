@@ -5,7 +5,7 @@
   position: relative;
   overflow: hidden;
   padding: clamp(64px, 8vw, 110px) 0 clamp(56px, 7vw, 90px);
-  background: #140a0f;
+  background: #101010;
   color: #fff;
 }
 
@@ -49,7 +49,7 @@
   display: flex;
   flex-direction: column;
   padding: 32px 26px 28px;
-  background: #1c1015;
+  background: #121212;
   border-radius: 14px;
   scroll-snap-align: start;
   transition: background 0.35s var(--ease);
@@ -92,13 +92,13 @@
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: #0a0306;
+  background: #0000;
 }
 .card-icon svg {
   width: 17px;
   height: 17px;
   fill: none;
-  stroke: var(--accent);
+  stroke: #ffff;
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;

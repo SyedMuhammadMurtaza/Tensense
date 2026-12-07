@@ -4,8 +4,8 @@
 .process {
   position: relative;
   overflow: hidden;
-  padding: clamp(72px, 9vw, 140px) 0;
-  background: linear-gradient(180deg, #1c0611 0%, #0a0306 100%);
+  padding: clamp(52px, 9vw, 90px) 0;
+  background: #640b36;
   color: #fff;
 }
 
@@ -14,6 +14,13 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: clamp(32px, 6vw, 96px);
   align-items: center;
+}
+
+.container-process{
+  width: 100%;
+    max-width: 1750px;
+    margin: 0 auto;
+    padding: 0 clamp(20px, 5vw, 64px);
 }
 
 /* ---------- Media: half circle + photo circle ---------- */
@@ -97,7 +104,7 @@
 .process-ribbon {
   position: absolute;
   top: 50%;
-  right: -30px;
+  right: -8px;
   width: clamp(120px, 15vw, 220px);
   transform: translateY(-50%);
   filter: drop-shadow(0 20px 40px rgba(255, 92, 154, 0.25));
