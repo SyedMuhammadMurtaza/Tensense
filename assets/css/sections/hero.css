@@ -59,9 +59,18 @@
 .row-bottom { flex: 180 1 0; }
 .tile-c1 { flex: 250 1 0; }
 .tile-c2 { flex: 256 1 0; }
-.tile-c3 { flex: 125 1 0; }
+.tile-c3 { flex: 125 0 0; }
 .tile-c4 { flex: 195 1 0; }
-.tile-c5 { flex: 175 1 0; }
+.tile-c5 { flex: 197 1 0; }
+
+.tile.tile-c5.is-visible {
+  height: 251px;
+  
+}
+
+.tile.tile-c3.is-visible{
+  height: 241px;
+}
 
 .tile {
   position: relative;
@@ -103,6 +112,8 @@
   .tile-a1 { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
   .tile-b1 { grid-row: span 2; aspect-ratio: auto; }
 }
+
+
 
 @media (max-width: 480px) {
   .hero-title { font-size: 8.4vw; }
