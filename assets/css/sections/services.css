@@ -16,12 +16,12 @@
   align-items: start;
 }
 .services-title {
-  margin: 0;
-  font-family: var(--font);
-  font-size: clamp(1.9rem, 3.2vw, 2.6rem);
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
+    margin: 0;
+    font-family: var(--font);
+    font-size: clamp(1.9rem, 4.2vw, 3.6rem);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.03em;
 }
 .services-intro .btn-pill { margin-top: 28px; }
 
@@ -80,8 +80,8 @@
 .card-top h3 {
   margin: 0;
   font-family: var(--font);
-  font-size: 18px;
-  font-weight: 600;
+  font-size: 23px;
+  font-weight: 500;
   line-height: 1.2;
   letter-spacing: -0.02em;
 }
@@ -105,14 +105,14 @@
 }
 
 .service-card p {
-  margin: 56px 0 0;
-  font-size: 13px;
+  margin: 32px 0 0;
+  font-size: 16px;
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.75);
 }
 .service-card .btn-pill--line {
   align-self: flex-start;
-  margin-top: 28px;
+  margin-top: 87px;
   background: transparent;
 }
 
@@ -127,7 +127,7 @@
   z-index: 1;
 }
 .card-tags li {
-  padding: 4px 10px;
+  padding: 9px 18px;
   font-size: 10px;
   font-weight: 600;
   text-transform: uppercase;

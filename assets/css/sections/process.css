@@ -18,7 +18,7 @@
 
 .container-process{
   width: 100%;
-    max-width: 1750px;
+    max-width: 1900px;
     margin: 0 auto;
     padding: 0 clamp(20px, 5vw, 64px);
 }
