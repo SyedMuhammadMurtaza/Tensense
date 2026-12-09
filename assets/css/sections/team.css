@@ -35,20 +35,20 @@
 .team-head p {
   max-width: 365px;
   margin: 0 0 8px;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.7);
 }
 
 /* ---------- Carousel ---------- */
 .team-scroller {
-  margin-top: clamp(36px, 4vw, 48px);
+  margin-top: clamp(60px, 5vw, 95px);
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
   cursor: grab;
   outline: none;
-  padding-inline: max(clamp(20px, 5vw, 64px), calc((73vw - 1240px) / 2 + 64px));
+  padding-inline: max(clamp(20px, 5vw, 64px), calc((73vw - 1240px) / 2 + -17px));
   scroll-padding-inline: max(clamp(20px, 5vw, 64px), calc((100vw - 1240px) / 2 + 64px));
 }
 .team-scroller::-webkit-scrollbar { display: none; }
@@ -91,7 +91,7 @@
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.75);
 }
-.team-info h3 { margin: 0; font-size: 13px; font-weight: 600; color: #fff; }
+.team-info h3 { margin-top: 15px; font-size: 15px; font-weight: 500; color: #fff; }
 .team-prev { color: rgba(255, 255, 255, 0.45); }
 
 /* Cards fade up one after another when the section enters */

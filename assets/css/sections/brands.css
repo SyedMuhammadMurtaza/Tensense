@@ -61,7 +61,7 @@
 /* Once a real logo is inside, drop the grey placeholder box */
 .logo-slot:has(img) { background: none; width: auto; }
 .logo-slot img {
-  max-height: 108px;
+  max-height: 116px;
   width: auto;
   height: auto;
   /* filter: grayscale(1) brightness(0.25); */

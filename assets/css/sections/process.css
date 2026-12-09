@@ -87,15 +87,15 @@
 .process-title {
   margin: 0;
   font-family: var(--font);
-  font-size: clamp(2rem, 3.8vw, 3.4rem);
-  font-weight: 700;
+  font-size: clamp(2rem, 3.8vw, 3.4em);
+  font-weight: 400;
   line-height: 1.08;
   letter-spacing: -0.04em;
 }
 .process-text p {
-  max-width: 470px;
+  max-width: 520px;
   margin: 24px 0 0;
-  font-size: clamp(15px, 1.3vw, 18px);
+  font-size: clamp(15px, 1.3vw, 19px);
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.6);
 }
