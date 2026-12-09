@@ -2,7 +2,7 @@
    About — big number with stickers, rating, testimonial, stats
    ========================================================= */
 .about {
-  padding:170px 0px 170px 0px;
+  padding:140px 0px 140px 0px;
   background: #030303;
   color: #fff;
 }
@@ -25,7 +25,7 @@
   display: inline-flex;
   align-items: flex-start;
   font-family: var(--font);
-  font-size: clamp(6rem, 14vw, 13rem);
+  font-size: clamp(6rem, 16vw, 16rem);
   font-weight: 900;
   line-height: 0.78;
   letter-spacing: -0.06em;
@@ -69,18 +69,18 @@
 /* ---------- Right column ---------- */
 .about-title {
   margin: 0;
-  font-family: var(--font);
-  font-size: clamp(1.9rem, 3.2vw, 2.6rem);
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
+    font-family: var(--font);
+    font-size: clamp(1.9rem, 4.2vw, 3.6rem);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.03em;
 }
 
 .rating {
   display: flex;
   align-items: center;
   gap: 14px;
-  margin-top: 22px;
+  margin-top: 32px;
 }
 .rating-score {
   display: flex;
@@ -88,9 +88,9 @@
   padding-right: 14px;
   border-right: 1px solid rgba(255, 255, 255, 0.2);
 }
-.rating-score strong { font-size: 22px; line-height: 1; }
-.rating-score span { font-size: 10px; margin-top: 4px; }
-.rating-meta { display: flex; flex-direction: column; gap: 6px; font-size: 10px; font-weight: 600; }
+.rating-score strong { font-size: 32px; line-height: 1; }
+.rating-score span { font-size: 16px; margin-top: 4px; }
+.rating-meta { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; }
 .stars { display: flex; gap: 3px; }
 .stars i {
   position: relative;
@@ -109,28 +109,29 @@
 
 .testimonial { margin: 12px 0 0; }
 .testimonial p {
-  margin: 0;
-  max-width: 340px;
-  font-size: 12px;
-  line-height: 1.6;
-  color: rgba(255, 255, 255, 0.65);
+  margin: 26px 0 0 0;
+    max-width: 600px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.65);
+    font-weight: 300;
 }
 .testimonial footer { display: flex; flex-direction: column; gap: 4px; margin-top: 24px; }
-.testimonial strong { font-size: 15px; }
-.testimonial footer span { font-size: 11px; color: rgba(255, 255, 255, 0.55); }
+.testimonial strong { font-size: 16px; }
+.testimonial footer span { font-size: 14px; color: rgba(255, 255, 255, 0.55); }
 
 /* ---------- Stats ---------- */
 .stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px;
-  margin-top: clamp(56px, 7vw, 80px) !important;
+  margin-top: clamp(56px, 7vw, 133px) !important;
 }
 .stat { display: flex; align-items: flex-start; gap: 12px; }
 .stat svg {
   flex: none;
-  width: 30px;
-  height: 30px;
+  width: 36px;
+  height: 34px;
   margin-top: 4px;
   fill: none;
   stroke: #fff;
@@ -148,7 +149,7 @@
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
-.stat div > span { margin-top: 4px; font-size: 12px; color: rgba(255, 255, 255, 0.6); }
+.stat div > span { margin-top: 8px; font-size: 16px; color: rgba(255, 255, 255, 0.6); }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
