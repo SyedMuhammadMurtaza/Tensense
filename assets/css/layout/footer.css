@@ -19,7 +19,7 @@
 .footer-brand address {
   margin-top: 26px;
   font-style: normal;
-  font-size: 14.5px;
+  font-size: 15.5px;
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.85);
 }
@@ -32,10 +32,10 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  height: 40px;
+  height: 42px;
   margin-top: 6px;
-  padding: 0 16px;
-  font-size: 12px;
+  padding: 0 20px;
+  font-size: 13px;
   font-weight: 600;
   background: var(--brand);
   border-radius: 100px;
@@ -45,7 +45,7 @@
 
 .footer-col h3 {
   margin: 0 0 14px;
-  font-size: 10px;
+  font-size: 16px;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -53,8 +53,8 @@
 }
 .footer-col ul { display: flex; flex-direction: column; gap: 6px; padding-left: 10px; }
 .footer-col a {
- font-size: 13px;
-  line-height: 1.6;
+ font-size: 15px;
+  line-height: 2.4;
   color: rgba(255, 255, 255, 0.9);
   transition: color 0.2s;
 }
@@ -72,8 +72,8 @@
   font-size: 9px;
   text-transform: uppercase;
 }
-.footer-bottom p { margin: 0; }
-.footer-legal { display: flex; gap: 32px; }
+.footer-bottom p { margin: 0; font-size: 11px; }
+.footer-legal { display: flex; gap: 32px; font-size: 11px; }
 .footer-legal a:hover { color: var(--accent); }
 .footer-social { display: flex; gap: 6px; }
 .footer-social a {
@@ -85,7 +85,7 @@
   transition: background 0.25s var(--ease);
 }
 .footer-social a:hover { background: rgba(255, 255, 255, 0.1); }
-.footer-social svg { width: 15px; height: 15px; fill: #fff; }
+.footer-social svg { width: 18px; height: 18px; fill: #fff; }
 
 @media (max-width: 860px) {
   .footer-top { grid-template-columns: 1fr 1fr; row-gap: 36px; }
