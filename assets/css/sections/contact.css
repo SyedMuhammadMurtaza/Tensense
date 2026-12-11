@@ -47,11 +47,11 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 14px 12px;
-  margin-top: 22px;
+  margin-top: 30px;
 }
 .field { display: flex; flex-direction: column; gap: 6px; }
 .field--full { grid-column: 1 / -1; }
-.field label { font-size: 11px; color: rgba(255, 255, 255, 0.9); }
+.field label { font-size: 13px; color: rgba(255, 255, 255, 0.9); }
 
 .contact-form input,
 .contact-form textarea {
@@ -129,8 +129,9 @@
   background: var(--brand);
 }
 .note-icon svg { width: 16px; height: 16px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; }
-.contact-note p { margin: 0; font-size: 11px; line-height: 1.45; color: var(--ink-soft); }
+.contact-note p { margin: 0; font-size: 14px; line-height: 1.45; color: var(--ink-soft); }
 .contact-note a { font-weight: 700; color: var(--brand); }
+
 
 /* ---------- Newsletter band ---------- */
 .newsletter {
