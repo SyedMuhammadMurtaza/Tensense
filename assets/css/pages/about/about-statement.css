@@ -44,7 +44,7 @@
 
 /* Big word. Empty data-image → brand gradient; with a photo → photo inside the letters */
 .statement-word {
-  --img: linear-gradient(110deg, #5a1634 0%, #800f45 35%, #3c0d22 55%, #9b2a5c 80%, #4a1029 100%);
+  --img: linear-gradient(110deg, #ffffff 0%, #bd3375 35%, #a5778c 55%, #9b2a5c 80%, #4b2535 100%);
   margin: clamp(40px, 6vw, 72px) 0 -0.18em;
   font-size: clamp(4rem, 16.5vw, 15.5rem);
   font-weight: 800;
