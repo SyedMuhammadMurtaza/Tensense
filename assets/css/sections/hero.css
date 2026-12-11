@@ -96,7 +96,7 @@
    Hero — responsive
    ========================================================= */
 @media (max-width: 900px) {
-  .hero { padding: 40px 0 64px; }
+  .hero { padding: 62px 0 64px; }
   .hero-sub { font-size: 15px; }
 
   /* Mosaic becomes a simple 2-column grid */
@@ -108,7 +108,7 @@
     aspect-ratio: auto;
   }
   .col, .row { display: contents; }
-  .tile { aspect-ratio: 4 / 3; }
+  .tile { aspect-ratio: 0 / 3; }
   .tile-a1 { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
   .tile-b1 { grid-row: span 2; aspect-ratio: auto; }
 }

@@ -87,7 +87,7 @@
 .process-title {
   margin: 0;
   font-family: var(--font);
-  font-size: clamp(2rem, 3.8vw, 3.4em);
+  font-size: clamp(2.3rem, 3.8vw, 3.4em);
   font-weight: 400;
   line-height: 1.08;
   letter-spacing: -0.04em;

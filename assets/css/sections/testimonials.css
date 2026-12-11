@@ -115,7 +115,7 @@
 }
 
 .t-name {
-  
+
 }
 .t-logo:has(img) { background: none; width: auto; }
 .t-logo img { height: 18px; width: auto; display: block; }
@@ -151,6 +151,12 @@
   font-size: 26px;
   font-weight: 300;
   letter-spacing: -0.02em;
+}
+
+@media (max-width: 900px) {
+.testimonials-title {
+  font-size: 35px;
+}
 }
 
 @media (max-width: 600px) {

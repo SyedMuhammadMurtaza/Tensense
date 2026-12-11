@@ -133,6 +133,9 @@
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
+  .solutions{
+    padding: 22px;
+  }
   .solutions-social {
     position: static;
     flex-direction: row;

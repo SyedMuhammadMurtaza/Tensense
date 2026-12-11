@@ -95,5 +95,5 @@
   .footer-top { grid-template-columns: 1fr; }
   .footer-col ul { padding-left: 0; }
   .footer-col a, .footer-brand address { font-size: 13px; }
-  .footer-bottom { flex-direction: column; align-items: flex-start; }
+  .footer-bottom { flex-direction: column;  }
 }

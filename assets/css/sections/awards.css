@@ -110,8 +110,29 @@
 .awards .slider-dots button { background: #cfcbc4; }
 .awards .slider-dots button[aria-selected="true"] { background: var(--brand); }
 
+@media (min-width: 1000px) {
+   .awards-title-mobile{
+    display: none;
+  }
+}
+
+
+
+
 @media (max-width: 960px) {
   .awards-slider .slider-track { --per-view: 2; }
+  .awards-title-mobile{
+  font-size: 35px;
+  margin: 16px 0 0;
+  font-family: var(--font);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  }
+  .awards-title-mobile span { color: var(--brand); }
+  .awards-title{
+    display: none;
+  }
 }
 @media (max-width: 600px) {
   .awards-head { flex-direction: column; align-items: flex-start; }
