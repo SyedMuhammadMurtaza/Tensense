@@ -292,26 +292,26 @@
             <p class="contact-intro">Connect with our team for a free consultation and a tailored digital growth strategy — no fluff, just results.</p>
 
             <!-- Sends to /apicontact.html (apicontact.html.js) -->
-            <form class="contact-form" id="contactFormBottom" novalidate>
+            <form class="contact-form" id="contactForm" novalidate>
               <div class="field">
-                <label for="cb-name">Your name</label>
-                <input id="cb-name" name="name" type="text" placeholder="e.g. John Smith" autocomplete="name" required />
+                <label for="cf-name">Your name</label>
+                <input id="cf-name" name="name" type="text" placeholder="e.g. John Smith" autocomplete="name" required />
               </div>
               <div class="field">
-                <label for="cb-email">Email address</label>
-                <input id="cb-email" name="email" type="email" placeholder="e.g. john@gmail.com" autocomplete="email" required />
+                <label for="cf-email">Email address</label>
+                <input id="cf-email" name="email" type="email" placeholder="e.g. john@gmail.com" autocomplete="email" required />
               </div>
               <div class="field">
-                <label for="cb-phone">Phone number</label>
-                <input id="cb-phone" name="phone" type="tel" placeholder="e.g. +1 222 444 66" autocomplete="tel" />
+                <label for="cf-phone">Phone number</label>
+                <input id="cf-phone" name="phone" type="tel" placeholder="e.g. +1 222 444 66" autocomplete="tel" />
               </div>
               <div class="field">
-                <label for="cb-company">Company name</label>
-                <input id="cb-company" name="company" type="text" placeholder="e.g. Execor" autocomplete="organization" />
+                <label for="cf-company">Company name</label>
+                <input id="cf-company" name="company" type="text" placeholder="e.g. Execor" autocomplete="organization" />
               </div>
               <div class="field field--full">
-                <label for="cb-message">Your message</label>
-                <textarea id="cb-message" name="message" rows="3" placeholder="Type here ..." required></textarea>
+                <label for="cf-message">Your message</label>
+                <textarea id="cf-message" name="message" rows="3" placeholder="Type here ..." required></textarea>
               </div>
               <!-- Honeypot: hidden from people, catches spam bots -->
               <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
@@ -323,18 +323,18 @@
           </div>
 
           <div class="contact-media">
-            <!-- <img src="assets/images/workcontact.html.webp" alt="Tensense team in a client meeting"> -->
+            <img src="assets/images/page-image/contact-banner-img2.png" alt="Tensense team in a client meeting">
             <div class="contact-note">
               <span class="note-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>
               <!-- Put your Google Calendar booking link in the href below -->
-              <p>Schedule an appointment at <a href="#" target="_blank" rel="noopener">Google Calendar</a> or fill out our form, and we'll contact you within one business day.</p>
+              <p>Schedule an appointment at <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3zUuTEg-YKZLYCH_DnNgmUvIjAloX8uMr-SiS--cZK5IyPitGzOL6iatPEJc266Q9Qw3dE3G_L" target="_blank" rel="noopener">Google Calendar</a> or fill out our form, and we'll contact you within one business day.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================== NEWSLETTER ===================== -->
+ <!-- ===================== NEWSLETTER ===================== -->
     <section class="newsletter" aria-label="Newsletter">
       <div class="container-wide newsletter-inner">
         <p>Join our inner circle. Every month we share real insights on digital trends, creative strategy, and what top brands are doing</p>
@@ -351,7 +351,7 @@
     </section>
   </main>
 
-  <!-- ===================== FOOTER ===================== -->
+ <!-- ===================== FOOTER ===================== -->
   <footer class="site-footer">
     <div class="container-wide footer-top">
       <div class="footer-brand">
@@ -373,36 +373,32 @@
         </a>
       </div>
 
-      <nav class="footer-col" aria-label="Industries">
-        <h3>Industries</h3>
+      <nav class="footer-col" aria-label="Company">
+        <h3>Company</h3>
         <ul>
-          <li><a href="#">Automotive</a></li>
-          <li><a href="#">Defense, Security &amp; Justice</a></li>
-          <li><a href="#">Energy &amp; Chemicals</a></li>
-          <li><a href="#">Health Care</a></li>
-          <li><a href="#">Investment Management</a></li>
-          <li><a href="#">Telecommunications</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="development.html">Services</a></li>
+          <li><a href="/">Portfolio</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </nav>
       <nav class="footer-col" aria-label="Services">
         <h3>Services</h3>
         <ul>
-          <li><a href="#">Consulting</a></li>
-          <li><a href="#">Audit &amp; Assurance</a></li>
-          <li><a href="#">Risk &amp; Financial Advisory</a></li>
-          <li><a href="#">AI &amp; Analytics</a></li>
-          <li><a href="#">M&amp;A &amp; Restructuring</a></li>
-          <li><a href="#">Tax</a></li>
+          <li><a href="development.html">Development</a></li>
+          <li><a href="ai-automation.html">AI &amp; Automation</a></li>
+          <li><a href="creative-designing.html">Creative Designing</a></li>
+          <li><a href="marketing-branding.html">Marketing &amp; Branding</a></li>
+          <li><a href="ecommerce.html">E-Commerce</a></li>
+          <li><a href="seo.html">SEO / AEO / GEO</a></li>
         </ul>
       </nav>
       <nav class="footer-col" aria-label="Quick links">
         <h3>Quick Links</h3>
         <ul>
-          <li><a href="#">Our philosophy</a></li>
-          <li><a href="#">Insights</a></li>
-          <li><a href="#">Success story</a></li>
-          <li><a href="#">Careers</a></li>
-          <li><a href="#">Our team</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
         </ul>
       </nav>
     </div>

@@ -14,22 +14,22 @@
 .contact-hero-head { text-align: center; }
 .contact-hero-head h1 {
   margin: 16px 0 10px;
-  font-family: var(--font-nav);
+  font-family: var(--font);
   font-size: clamp(1.9rem, 3.4vw, 2.6rem);
   font-weight: 400;
   letter-spacing: -0.02em;
   color: var(--brand);
 }
-.contact-hero-head p { margin: 0; font-size: 13px; color: var(--brand); }
+.contact-hero-head p { margin-top: 17px; font-size: 17px; color: var(--brand); }
 
 .contact-info {
   display: flex;
   justify-content: space-between;
   gap: 24px;
-  margin-top: clamp(40px, 5vw, 56px);
+  margin-top: clamp(40px, 5vw, 80px);
 }
-.contact-info li { display: flex; align-items: center; gap: 12px; font-size: 12px; line-height: 1.5; }
-.contact-info small { display: block; font-size: 11px; color: var(--ink-soft); }
+.contact-info li { display: flex; align-items: center; gap: 12px; font-size: 15px; line-height: 1.5; }
+.contact-info small { display: block; font-size: 20px; color: var(--brand); }
 .contact-info a:hover { color: var(--brand); }
 .info-icon {
   flex: none;
@@ -77,9 +77,9 @@
   transition: border-color 0.3s var(--ease), box-shadow 0.4s var(--ease), transform 0.4s var(--ease);
 }
 .office-card:hover { border-color: transparent; box-shadow: 0 20px 40px rgba(60, 5, 30, 0.1); transform: translateY(-4px); }
-.office-card h3 { margin: 18px 0 18px; font-family: var(--font-nav); font-size: 17px; font-weight: 500; color: var(--brand); }
-.office-city { margin: 0 0 4px; font-size: 12px; color: var(--brand); }
-.office-card address { font-style: normal; font-size: 11px; line-height: 1.5; color: var(--ink-soft); }
+.office-card h3 { margin: 34px 0 18px; font-family: var(--font-nav); font-size: 23px; font-weight: 500; color: var(--brand); }
+.office-city { margin: 0 0 4px; font-size: 16px; color: var(--brand); }
+.office-card address { font-style: normal; font-size: 15px; line-height: 1.5; color: var(--ink-soft); }
 .office-link {
   display: inline-flex;
   align-items: center;
