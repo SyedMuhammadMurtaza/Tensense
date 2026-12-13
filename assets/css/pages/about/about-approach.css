@@ -65,9 +65,9 @@
 
 /* ---------- Right ---------- */
 .approach-lead {
-  max-width: 420px;
+  max-width: 700px;
   margin: 0 0 28px;
-  font-size: 12.5px;
+  font-size: 16.5px;
   line-height: 1.6;
   color: var(--ink-soft);
 }
@@ -81,7 +81,7 @@
   align-items: center;
   width: 100%;
   padding: 18px 0;
-  font-size: 13px;
+  font-size: 18px;
   font-weight: 600;
   text-align: left;
 }
@@ -113,10 +113,10 @@
 .acc-panel > div { overflow: hidden; }
 .acc-item.is-open .acc-panel { grid-template-rows: 1fr; }
 .acc-panel p {
-  max-width: 400px;
+  max-width: 700px;
   margin: 0;
   padding-bottom: 18px;
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.6;
   color: var(--ink-soft);
 }

@@ -59,7 +59,7 @@
   padding: 0 0 4px;
   border: 0;
   background: none;
-  font: 600 12px/1.4 var(--font);
+  font: 600 16px/1.4 var(--font);
   white-space: nowrap;
   color: var(--ink);
   cursor: pointer;
@@ -80,7 +80,7 @@
 
 .intro-panel p {
   margin: 0 0 22px;
-  font-size: 13.5px;
+  font-size: 17.5px;
   line-height: 1.6;
   color: var(--ink-soft);
 }

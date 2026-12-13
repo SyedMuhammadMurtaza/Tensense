@@ -26,10 +26,10 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
 }
-.about-solutions-content { grid-column: 2; max-width: 420px; }
+.about-solutions-content { grid-column: 2; max-width: 700px; }
 .about-solutions-content h2 {
   margin: 0 0 12px;
-  font-size: clamp(1.3rem, 2vw, 1.6rem);
+  font-size: clamp(1.3rem, 2vw, 2.2rem);
   font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.02em;
@@ -42,7 +42,7 @@
 }
 .about-solutions-content p {
   margin: 0 0 18px;
-  font-size: 12.5px;
+  font-size: 17.5px;
   line-height: 1.6;
   color: var(--ink-soft);
 }
@@ -51,7 +51,7 @@
   position: relative;
   padding-left: 18px;
   margin-bottom: 8px;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 500;
 }
 .check-list li::before {
@@ -93,7 +93,7 @@
   font-variant-numeric: tabular-nums;
 }
 .kpi-number sup { font-size: 0.5em; line-height: 1; margin-left: 2px; }
-.kpi-label { display: block; margin-top: 8px; font-size: 11px; color: var(--ink-soft); }
+.kpi-label { display: block; margin-top: 8px; font-size: 15px; color: var(--ink-soft); }
 
 @media (max-width: 860px) {
   .about-solutions-grid { grid-template-columns: 1fr; }

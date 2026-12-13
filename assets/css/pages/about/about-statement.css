@@ -5,7 +5,7 @@
    ========================================================= */
 .about-statement {
   position: relative;
-  background: var(--brand-dark);
+  background: #640b36;
   color: #fff;
   padding-top: clamp(56px, 7vw, 88px);
   overflow: hidden;
